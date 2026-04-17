@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "ancient_dragon_horns"
+display_name = "古龍之角"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "象牙白龍角向後延伸，表面刻滿發光的藍色符文，基部覆蓋著閃爍虹光的龍鱗。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

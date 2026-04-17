@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "seed_ice_flower"
+display_name = "冰晶花種子"
+item_type = "seed"
+short_desc = "播種後可收成冰晶花。"
+tags = PackedStringArray("seed")

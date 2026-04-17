@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "mirror_leaf"
+display_name = "鏡面之心"
+item_type = "material"
+short_desc = "帶鏡面光澤的葉材，可作精緻工藝材料。"
+tags = PackedStringArray("crop")

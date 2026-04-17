@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "moonlight_breath_studs"
+display_name = "月光氣息耳飾"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "像月亮般溫潤的冷黃色晶體，外層包裹著一層若隱若現的透明氣泡翅膀，會以高頻率拍動。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

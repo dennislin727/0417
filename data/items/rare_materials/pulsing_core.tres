@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "pulsing_core"
+display_name = "脈動核心"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一個機械與生物結合的球體，半透明的紅色外殼下，包裹著一個正在跳動的金屬心臟，周圍連接著幾根細小的發光光纖。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "lava_tear"
+display_name = "熔岩之淚"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一顆巨大的、水滴形狀的岩漿。雖然是岩漿，但外表像是一顆發熱的紅寶石，頂端冒著一縷細細的小黑煙。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material", "fire")

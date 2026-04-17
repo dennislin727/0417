@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "chronos_butterfly_clip"
+display_name = "蝶語沙漏髮飾"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "一個由夢境蛾翅膀構成的髮夾，中心嵌著一個微型沙漏。沙漏中的金色時光砂會隨著蛾翅膀的扇動而上下漂浮。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

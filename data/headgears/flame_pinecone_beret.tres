@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "flame_pinecone_beret"
+display_name = "赤焰松果貝雷帽"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "形狀像巨大肥短的松果，鱗片像火苗般跳動，頂端裝飾著如寶石般的熔岩之淚。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

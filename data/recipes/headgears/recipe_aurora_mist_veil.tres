@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_aurora_mist_veil"
+display_name = "鐵匠：極光迷霧面紗"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "mist_spider_silk"
+}, {
+"amount": 1,
+"item_id": "aurora_dew"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "aurora_mist_veil"
+}]
+unlock_item_ids = PackedStringArray()

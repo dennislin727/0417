@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "eye_of_core_and_cosmos"
+display_name = "地心與星辰之眼"
+rarity = "special"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "這是一副懸浮在角色眼前的全息投影目鏡。左眼流動著岩漿的熱能，右眼閃爍著深海的冷光，中心的沙漏齒輪不斷轉動，彷彿能洞察過去與未來。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

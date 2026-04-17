@@ -1,0 +1,60 @@
+[gd_resource type="Resource" script_class="PetResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/PetResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pet_id = "squirrel/pet_squirrel_001"
+display_name = "餘燼松鼠"
+attribute = "fire"
+personality = "steady"
+species = "squirrel"
+rarity = "base"
+base_stats = {
+"atk": 58,
+"crit_damage": 1.5,
+"crit_rate": 0.1,
+"def": 22,
+"hp": 310,
+"speed": 100
+}
+normal_attack = {
+"coefficient": 1.0,
+"id": "fire_basic",
+"name": "火種撞擊",
+"priority": "medium",
+"range_type": "melee",
+"speed_profile": "standard"
+}
+skill_active = {
+"cooldown_sec": 16.0,
+"damage_multiplier": 1.8,
+"debuff": {
+"duration_sec": 3.0,
+"type": "burn"
+},
+"description": "灼燒",
+"name": "火圈堅果",
+"skill_id": "fire_ult_001",
+"tags": ["cc"],
+"targeting": "single"
+}
+skill_passive = {
+"description": "",
+"name": "",
+"skill_id": "",
+"tags": []
+}
+drop_table = [{"item_id": "pet_essence_squirrel_001", "quantity_max": 2, "quantity_min": 1, "weight": 100}]
+evolution_id = "squirrel/pet_squirrel_002"
+evolution_branch_ids = []
+is_final_form = false
+sprite_frames_path = "res://data/temp_frames/temp_pet01_frames.tres"
+animation_profile = {
+"attack_frames": 6,
+"death_frames": 6,
+"fps": 10,
+"hit_frames": 3,
+"idle_frames": 4,
+"special_frames": 5
+}

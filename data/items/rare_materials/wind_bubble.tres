@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "wind_bubble"
+display_name = "風之氣泡"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一個完全透明的圓形氣泡，中心包裹白色小旋風，兩側有由風構成、若隱若現的小翅膀。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material", "wind")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "emerald_steel_fortificator"
+display_name = "鋼玉強韌劑"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：翡翠石花 + 鋼鐵藤蔓。質地像液態寶石般厚重的深綠色汁液。這種來自礦物系植物的結合，能讓使用者的肌肉纖維變得像鋼鐵般堅固。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "windy_wing_earpieces"
+display_name = "風之羽翼耳飾"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "透明氣泡包裹著蘋果綠蟬翼，兩側的小翅膀會以極高頻率拍動，彈出螺旋旋風。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "item_ruby"
+display_name = "紅寶石"
+rarity = "rare"
+source_stages = PackedStringArray("stage_1_5")
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+tags = PackedStringArray("rare_material")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="OpeningHomesteadPrologueData" load_steps=2 format=3 uid="uid://we4k214io2kg"]
+
+[ext_resource type="Script" uid="uid://ck0thu8f1j2k" path="res://resources/OpeningHomesteadPrologueData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+wake_lines = null
+mom_01 = null
+mom_02 = null
+mom_after_breakfast = null
+mom_03 = null
+doodoo_dash_line = null
+mom_04 = null
+mom_closing_a = null
+mom_closing_b = null
+doodoo_lines = null

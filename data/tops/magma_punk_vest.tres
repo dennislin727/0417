@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "magma_punk_vest"
+display_name = "熔岩龐克皮衣"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "黑皮革質感外套，裂縫中透出岩漿橘光，肩膀有松果護肩，冒著細細黑煙。"
+tags = PackedStringArray("equip", "top", "cosmetic")

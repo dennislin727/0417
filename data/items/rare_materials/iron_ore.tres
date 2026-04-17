@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "iron_ore"
+display_name = "鐵礦石"
+item_type = "material"
+short_desc = "鐵匠常用素材，可打造戒飾等裝備。"
+tags = PackedStringArray("ore", "blacksmith")

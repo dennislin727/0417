@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "soul_ember_veil"
+display_name = "靈魂餘燼遮面紗"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "銀白色面紗質地軟綿，額頭處停留著那隻青藍色、吐著圓圈像素的火苗幽靈。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

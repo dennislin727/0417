@@ -1,0 +1,184 @@
+[gd_scene load_steps=10 format=3 uid="uid://dt6jdnus2m1ws"]
+
+[ext_resource type="Script" uid="uid://cp4sgudehphph" path="res://scripts/ui/WarehouseBagPanel.gd" id="1_panel_script"]
+[ext_resource type="Texture2D" uid="uid://2tpajhnpl33e" path="res://assets/ui/itemslot/inv_panel_bg.png" id="2_panel_bg"]
+[ext_resource type="Texture2D" uid="uid://dg1iha2ejbgjn" path="res://assets/ui/itemslot/inv_panel_frame.png" id="3_panel_frame"]
+[ext_resource type="Texture2D" uid="uid://ch1h05qos8jrv" path="res://assets/ui/itemslot/inv_tab_normal.png" id="4_tab_normal"]
+[ext_resource type="FontFile" uid="uid://de4gw6p2lunjg" path="res://assets/ui/PixelFont.ttf" id="5_font"]
+[ext_resource type="Texture2D" uid="uid://dmarfiqgue65f" path="res://assets/ui/itemslot/inv_scroll_track.png" id="6_scroll_track"]
+[ext_resource type="Texture2D" uid="uid://1tbpb0252ya5" path="res://assets/ui/itemslot/inv_scroll_thumb.png" id="7_scroll_thumb"]
+[ext_resource type="Texture2D" uid="uid://pt8sgmwlhji6" path="res://assets/ui/itemslot/inv_tab_change.png" id="8_sort_icon"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_scroll"]
+
+[node name="WarehouseBagPanel" type="Control"]
+z_index = 8
+custom_minimum_size = Vector2(202, 244)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 202.0
+offset_bottom = 244.0
+mouse_filter = 1
+script = ExtResource("1_panel_script")
+
+[node name="PanelBg" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -1.0
+offset_right = 201.0
+offset_bottom = 210.0
+mouse_filter = 2
+texture = ExtResource("2_panel_bg")
+
+[node name="CropTabBtn" type="TextureButton" parent="."]
+unique_name_in_owner = true
+z_index = 4
+layout_mode = 0
+offset_left = 6.0
+offset_right = 91.0
+offset_bottom = 31.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("4_tab_normal")
+texture_pressed = ExtResource("4_tab_normal")
+texture_hover = ExtResource("4_tab_normal")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="CropTabLabel" type="Label" parent="CropTabBtn"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 2.0
+offset_right = -1.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_font")
+theme_override_font_sizes/font_size = 13
+text = "農作物"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GeneralTabBtn" type="TextureButton" parent="."]
+unique_name_in_owner = true
+z_index = 4
+layout_mode = 0
+offset_left = 91.0
+offset_right = 176.0
+offset_bottom = 31.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("4_tab_normal")
+texture_pressed = ExtResource("4_tab_normal")
+texture_hover = ExtResource("4_tab_normal")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="GeneralTabLabel" type="Label" parent="GeneralTabBtn"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 1.0
+offset_right = -1.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_font")
+theme_override_font_sizes/font_size = 13
+text = "一般道具"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SortBtn" type="TextureButton" parent="."]
+unique_name_in_owner = true
+z_index = 4
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.908
+anchor_top = 0.072
+anchor_right = 0.908
+anchor_bottom = 0.072
+offset_left = -7.41602
+offset_top = -5.568
+offset_right = 7.58398
+offset_bottom = 5.432
+pivot_offset = Vector2(7, 6)
+focus_mode = 0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("8_sort_icon")
+texture_pressed = ExtResource("8_sort_icon")
+texture_hover = ExtResource("8_sort_icon")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="InventoryScroll" type="ScrollContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 12.0
+offset_top = 38.0
+offset_right = 190.0
+offset_bottom = 209.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_scroll")
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="InventoryGrid" type="GridContainer" parent="InventoryScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 4
+
+[node name="PanelFrame" type="TextureRect" parent="."]
+z_index = 2
+layout_mode = 0
+offset_left = -1.0
+offset_right = 201.0
+offset_bottom = 210.0
+mouse_filter = 2
+texture = ExtResource("3_panel_frame")
+metadata/_edit_lock_ = true
+
+[node name="ScrollVisualRoot" type="Control" parent="."]
+z_index = 5
+anchors_preset = 0
+offset_left = 181.0
+offset_top = 37.0
+offset_right = 200.0
+offset_bottom = 195.0
+mouse_filter = 2
+
+[node name="ScrollTrackRect" type="TextureRect" parent="ScrollVisualRoot"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.579
+anchor_right = 0.263
+anchor_bottom = 1.0
+offset_left = 0.00100136
+offset_right = 0.00299978
+mouse_filter = 2
+texture = ExtResource("6_scroll_track")
+stretch_mode = 5
+
+[node name="ScrollThumbRect" type="TextureRect" parent="ScrollVisualRoot"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.684
+anchor_top = 0.082
+anchor_right = 0.316
+anchor_bottom = 0.475
+offset_left = -0.00399971
+offset_top = 0.0439997
+offset_right = -0.00400019
+offset_bottom = -0.0500031
+mouse_filter = 2
+texture = ExtResource("7_scroll_thumb")
+stretch_mode = 5

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "glass_slime_regeneration"
+display_name = "再生甘露"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：玻璃草 + 史萊姆。像透明果凍般的藥水，散發淡淡清香，提供持續性的群體修復與生命回覆效果。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "timeless_starfall_mantle"
+display_name = "時光星隕披肩"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "這是一件流動著金沙與星辰的披肩。披肩的末端是不斷滴落、又會自動回到原位（時光倒流）的熔岩液體，視覺效果極其華麗。"
+tags = PackedStringArray("equip", "top", "cosmetic")

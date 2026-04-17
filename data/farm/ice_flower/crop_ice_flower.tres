@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FarmCropResource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/FarmCropResource.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/items/seed/ice_flower.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+crop_id = "crop_ice_flower"
+display_name = "冰晶花"
+seed_item_id = "seed_ice_flower"
+output_item_id = "ice_flower"
+mature_texture = ExtResource("2")
+mom_hint = "這個花瓣很消暑，甜甜的很好吃"
+stage_durations_sec = PackedInt32Array(1, 9, 1)
+yield_min = 1
+yield_max = 2

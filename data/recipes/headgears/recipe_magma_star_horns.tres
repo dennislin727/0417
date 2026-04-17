@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_magma_star_horns"
+display_name = "鐵匠：熔岩星屑之角"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "lava_tear"
+}, {
+"amount": 1,
+"item_id": "starfall_ore"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "magma_star_horns"
+}]
+unlock_item_ids = PackedStringArray()

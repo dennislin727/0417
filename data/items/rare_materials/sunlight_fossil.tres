@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "sunlight_fossil"
+display_name = "陽光化石"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一塊半透明的金琥珀石，內部封存著一片古代的葉脈，葉脈散發著永不熄滅的溫暖金光。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

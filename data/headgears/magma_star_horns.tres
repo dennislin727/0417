@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "magma_star_horns"
+display_name = "熔岩星屑之角"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "一對由黑色岩漿冷卻構成的小角，角尖滴落著紅寶石般的熔岩液體，角身內部則隱約透出金黃色的星砂閃爍。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "seed_golden_wheat"
+display_name = "黃金稻穗種子"
+item_type = "seed"
+short_desc = "成熟後能收成飽滿稻穗，適合一口氣播滿田地。"
+tags = PackedStringArray("seed")

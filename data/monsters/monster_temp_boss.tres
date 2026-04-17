@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="MonsterResource" load_steps=2 format=3 uid="uid://blm7oflvwtxxn"]
+
+[ext_resource type="Script" uid="uid://bjtywg5m5slus" path="res://resources/MonsterResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+monster_id = "monster_temp_boss"
+display_name = "史萊姆王"
+attribute = "neutral"
+base_stats = {
+"atk": 60,
+"crit_damage": 1.5,
+"crit_rate": 0.05,
+"def": 12,
+"hp": 900,
+"speed": 200
+}
+skills = Array[Dictionary]([{
+"coefficient": 1.0,
+"cooldown_sec": 0.0,
+"damage_multiplier": 1.0,
+"name": "落石預警",
+"skill_id": "boss_cell_strike",
+"tags": ["ultimate"],
+"targeting": "grid_cell",
+"windup_sec": 2.0
+}])
+sprite_frames_path = "res://data/temp_frames/temp_monster_frames.tres"
+is_boss = false
+sealable = true
+seal_hp_threshold = 0.35
+base_capture_rate = 0.4
+capture_pet_resource_path = "res://data/pets/squirrel/pet_squirrel_001.tres"
+boss_flags = {
+"has_cut_in": true,
+"has_special_windup": true,
+"interruptible_by_cc_ultimate": true
+}

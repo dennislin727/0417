@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "woven_glass_grass"
+display_name = "玻璃草編髮飾"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "像糖果般清透的草葉編織而成的簡約髮飾，隨著角度散發淡淡虹光。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

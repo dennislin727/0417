@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "seed_emerald_stone_flower"
+display_name = "翡翠石花種子"
+item_type = "seed"
+short_desc = "可播種於家園農地，成熟後收成翡翠石花。"
+tags = PackedStringArray("seed")

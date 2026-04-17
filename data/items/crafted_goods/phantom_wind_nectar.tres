@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "phantom_wind_nectar"
+display_name = "急速露露"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：幻想花 + 翡翠蟬翼。瓶中似乎有氣流在旋轉，喝下後手腳變得極其輕盈，連續揮動武器的頻率顯著提升。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

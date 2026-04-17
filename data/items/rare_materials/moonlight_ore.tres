@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "moonlight_ore"
+display_name = "月光原石"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一塊不規則的深紫色礦石，核心裂縫中鑲嵌著一顆發出淡淡冷黃光的圓形晶體，看起來就像礦石懷抱著一輪滿月。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material", "ore")

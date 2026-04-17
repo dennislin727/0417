@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "iridescent_dragon_mask"
+display_name = "虹彩龍骨假面"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "覆蓋上半臉的骨質面具，邊緣鑲嵌著隨著角度變換紅、綠、藍三色的龍鱗，面具上的符文會規律地閃爍藍光。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

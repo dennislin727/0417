@@ -1,0 +1,69 @@
+section,key,value,unit,notes
+stamina,stamina_cap,45,point,Assumed fixed cap from request
+stamina,regen_rate,1_per_5min,point,1 point every 5 minutes
+stamina,regen_per_hour,12,point,
+stamina,regen_per_day,288,point,
+stamina,normal_stage_cost,3,point,Per run
+stamina,normal_runs_per_day,96,run,By natural stamina only
+stamina,time_to_full_from_zero,225,min,3h45m
+stamina,overflow_free_offline_window,225,min,Max offline without overflow
+sweep,sweep_daily_limit,none,,No daily count limit
+sweep,sweep_cost_equals_normal,true,,Cost same as manual run
+sweep,sweep_drop_equals_normal,true,,Drop rates equal to manual run
+combat,target_ttk_neutral,18,sec,Standard monster at equal level
+combat,ttk_recommended_range,15_to_25,sec,Design target range
+combat,avg_wave_duration,22_to_28,sec,3v3 wave
+combat,avg_battle_duration_3waves,70_to_90,sec,Excluding result UI
+atb,basic_attack_cycle,2.4,sec,Standard attack cycle
+atb,ultimate_cycle,16,sec,Average ultimate cycle
+atb,actions_per_pet_per_24s,10,action,24/2.4
+atb,team_basic_actions_per_wave,30,action,3 pets * 10
+atb,team_ult_actions_per_wave,4.5,action,3 pets * (24/16)
+atb,team_total_actions_per_wave,34.5,action,Basic + ultimate
+multiplier,attribute_advantage,1.20,x,Element advantage
+multiplier,attribute_disadvantage,0.85,x,Element disadvantage
+multiplier,weather_bonus,1.10,x,Matching weather
+multiplier,other_buffs_cap,1.25,x,Final multiplicative cap bucket
+multiplier,extreme_positive_total,1.65,x,1.20*1.10*1.25
+multiplier,extreme_negative_total,0.765,x,0.85*0.90
+growth,star_1_hp_coeff,1.00,x,
+growth,star_2_hp_coeff,1.22,x,
+growth,star_3_hp_coeff,1.49,x,
+growth,star_4_hp_coeff,1.82,x,
+growth,star_5_hp_coeff,2.22,x,
+growth,star_1_atk_coeff,1.00,x,
+growth,star_2_atk_coeff,1.18,x,
+growth,star_3_atk_coeff,1.39,x,
+growth,star_4_atk_coeff,1.64,x,
+growth,star_5_atk_coeff,1.94,x,
+evolution,essence_1_to_2,10,essence,
+evolution,essence_2_to_3,20,essence,
+evolution,essence_3_to_4,30,essence,
+evolution,essence_4_to_5,50,essence,
+evolution,essence_to_3_star_total,30,essence,
+evolution,assumed_target_essence_drop_rate,0.25,probability,Expected value model
+evolution,expected_runs_to_3_star,120,run,30/0.25
+evolution,expected_stamina_to_3_star,360,point,120*3
+evolution,expected_days_focused,1.25,day,360/288
+evolution,expected_days_at_40pct_focus,3.13,day,1.25/0.4
+debuff,root_duration,2.0,sec,束縛
+debuff,freeze_duration,2.0,sec,凍結
+debuff,sleep_duration,3.0,sec,沉睡
+debuff,silence_duration,2.0,sec,沈默
+debuff,burn_duration,3.0,sec,灼燒
+debuff,night_bonus_for_sleep_and_silence,2.0,sec,Weather bonus
+buff,stacking_rule_same_type,additive,,Same-type buffs are additive
+buff,stacking_rule_cross_type,multiplicative,,Different-type buckets are multiplicative
+buff,gluttony_scope,dessert_only,,+30% only applies to dessert effects
+buff,attack_bonus_cap,0.60,ratio,+60%
+buff,damage_reduction_cap,0.40,ratio,40%
+buff,cc_extension_cap,0.50,ratio,+50% of base duration
+buff,crit_rate_cap,0.75,ratio,75%
+pet_sample,pet_fire_001,餘燼松鼠,,,see pet rows below
+pet_sample,pet_water_001,寒冰蝙蝠,,,see pet rows below
+pet_sample,pet_wood_001,翡翠甲蟲,,,see pet rows below
+
+pet_id,name,attribute,rarity,star,hp,atk,def,speed,crit_rate,crit_damage,skill_cd_sec,ult_multiplier,debuff_type,debuff_duration_sec
+pet_fire_001,餘燼松鼠,fire,common,1,310,58,22,100,0.10,1.50,16,1.80,burn,3.0
+pet_water_001,寒冰蝙蝠,water,common,1,295,56,24,102,0.10,1.50,16,1.70,freeze,2.0
+pet_wood_001,翡翠甲蟲,wood,common,1,340,52,28,96,0.08,1.50,17,1.75,poison,3.0

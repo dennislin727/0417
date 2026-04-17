@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "mist_spider_silk"
+display_name = "迷霧蛛絲"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一團糾結在一起的銀白色絲線，看起來軟綿綿的像棉花糖，但周圍始終籠罩著一層淡淡的灰色霧氣。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

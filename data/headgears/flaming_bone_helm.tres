@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "flaming_bone_helm"
+display_name = "烈焰碎骨頭盔"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "龍骨構造的底座上纏繞著燃燒的松果鱗片，不斷噴發熱氣與細微火星。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

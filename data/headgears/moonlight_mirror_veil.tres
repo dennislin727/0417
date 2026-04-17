@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "moonlight_mirror_veil"
+display_name = "月光鏡影頭紗"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "以月光原石為中心扣件，垂下由鏡面葉片串連的長紗，轉身時會反射強烈銀藍閃光。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

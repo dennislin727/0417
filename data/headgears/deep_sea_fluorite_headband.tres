@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "deep_sea_fluorite_headband"
+display_name = "螢石晶簇髮圈"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "三顆深海螢石鑲嵌在厚實的翡翠石葉片上，深藍與翠綠形成強烈視覺對比。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

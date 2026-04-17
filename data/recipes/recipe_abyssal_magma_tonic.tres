@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_abyssal_magma_tonic"
+display_name = "甜點店：深海補品"
+shop_type = "dessert"
+input_items = [{
+"amount": 1,
+"item_id": "magma_seed"
+}, {
+"amount": 1,
+"item_id": "deep_sea_fluorite"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "abyssal_magma_tonic"
+}]
+unlock_item_ids = PackedStringArray()

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_slime_leaf_sunhat"
+display_name = "鐵匠：史萊姆葉片遮陽帽"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "slime"
+}, {
+"amount": 1,
+"item_id": "sun_petal"
+}, {
+"amount": 1,
+"item_id": "mirror_leaf"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "slime_leaf_sunhat"
+}]
+unlock_item_ids = PackedStringArray()

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "ancient_scale_underarmor"
+display_name = "古龍鱗甲襯衣"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "緊身的生物裝甲。表面覆蓋著厚實且帶有虹光的盾形鱗片，胸口鑲嵌著發光的陽光化石，結構像巨龍脊椎般剛硬。"
+tags = PackedStringArray("equip", "top", "cosmetic")

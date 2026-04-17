@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="MonsterResource" load_steps=2 format=3 uid="uid://7c0u7n17a8yq"]
+
+[ext_resource type="Script" uid="uid://bjtywg5m5slus" path="res://resources/MonsterResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+monster_id = "monster_boss_gatekeeper"
+display_name = "門檻守衛"
+attribute = "neutral"
+base_stats = {
+"atk": 85,
+"crit_damage": 1.6,
+"crit_rate": 0.08,
+"def": 18,
+"hp": 2200,
+"speed": 70
+}
+skills = Array[Dictionary]([{
+"coefficient": 0.95,
+"name": "重擊",
+"skill_id": "boss_gatekeeper_basic",
+"tags": []
+}, {
+"coefficient": 0.4,
+"cooldown_sec": 18.0,
+"debuff": {
+"duration_sec": 4.5,
+"type": "stun"
+},
+"name": "全域震盪",
+"skill_id": "boss_gatekeeper_ult",
+"tags": ["ultimate", "cc"]
+}])
+sprite_frames_path = ""
+is_boss = true
+sealable = true
+seal_hp_threshold = 0.35
+base_capture_rate = 0.35
+capture_pet_resource_path = "res://data/pets/squirrel/pet_squirrel_001.tres"
+boss_flags = {
+"has_aoe_stun": true,
+"has_cut_in": true,
+"has_special_windup": true,
+"interruptible_by_cc_ultimate": true
+}

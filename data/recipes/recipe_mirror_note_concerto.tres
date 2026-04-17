@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_mirror_note_concerto"
+display_name = "甜點店：鏡律共振水"
+shop_type = "dessert"
+input_items = [{
+"amount": 1,
+"item_id": "mirror_leaf"
+}, {
+"amount": 1,
+"item_id": "musical_note_flower"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "mirror_note_concerto"
+}]
+unlock_item_ids = PackedStringArray()

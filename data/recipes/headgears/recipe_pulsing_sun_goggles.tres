@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_pulsing_sun_goggles"
+display_name = "鐵匠：脈動太陽單鏡"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "pulsing_core"
+}, {
+"amount": 1,
+"item_id": "sunlight_fossil"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "pulsing_sun_goggles"
+}]
+unlock_item_ids = PackedStringArray()

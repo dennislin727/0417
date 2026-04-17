@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FarmCropResource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/FarmCropResource.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/items/seed/glass_grass.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+crop_id = "crop_glass_grass"
+display_name = "玻璃草"
+seed_item_id = "seed_glass_grass"
+output_item_id = "glass_grass"
+mature_texture = ExtResource("2")
+mom_hint = "葉片晶瑩剔透，其實是映照你純潔的心~"
+stage_durations_sec = PackedInt32Array(1, 8, 1)
+yield_min = 1
+yield_max = 3

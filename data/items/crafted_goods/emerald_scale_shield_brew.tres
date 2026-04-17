@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "emerald_scale_shield_brew"
+display_name = "守護盾水"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：翡翠石花 + 虹彩鱗片。藥水質地濃稠帶金屬光澤，飲用後皮膚表面浮現若隱若現的幾何波紋，抵擋外界傷害。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

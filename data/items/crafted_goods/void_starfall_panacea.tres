@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "void_starfall_panacea"
+display_name = "全能密劑"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：虛空果實 + 星隕礦石。瓶內如同縮小的銀河系，飲用後會隨機獲得兩項強力增益，是挑戰強敵的最終手段。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

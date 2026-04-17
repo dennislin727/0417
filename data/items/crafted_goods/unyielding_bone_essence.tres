@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "unyielding_bone_essence"
+display_name = "剛毅藥粉"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：龍骨枝 + 符文骨片。研磨成細粉後的灰色藥劑，喝下後意志如鋼鐵般堅定，無視擊飛或暈眩等控制效果。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

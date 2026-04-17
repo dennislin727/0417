@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "moonlight_steel_heart_ointment"
+display_name = "意志軟膏"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：鋼鐵藤蔓 + 月光原石。深灰色帶銀色亮粉的濃稠液體，飲用後內心平靜如月下湖面，任何異常狀態都難以動搖。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

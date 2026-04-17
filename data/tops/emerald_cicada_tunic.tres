@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "emerald_cicada_tunic"
+display_name = "翡翠蟬翼輕甲"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "極輕盈的半透明上衣，由蟬翼拼接而成，點綴著如糖果般的玻璃草葉與螢光粒子。"
+tags = PackedStringArray("equip", "top", "cosmetic")

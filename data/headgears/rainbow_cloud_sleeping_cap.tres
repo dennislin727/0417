@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "rainbow_cloud_sleeping_cap"
+display_name = "彩虹雲朵睡帽"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "蓬鬆如彩虹雲朵的絲線帽，上方停著閃爍星光的夢境蛾，邊緣帶有光譜色變幻。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

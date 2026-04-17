@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "void_stardust_cloak"
+display_name = "星辰虛空斗篷"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "斗篷本體像深邃黑洞，內襯是星雲色澤，邊緣鑲嵌礦石，走動時流下金色星砂。"
+tags = PackedStringArray("equip", "top", "cosmetic")

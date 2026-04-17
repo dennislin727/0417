@@ -1,0 +1,142 @@
+[gd_scene load_steps=4 format=3 uid="uid://uavt501yhc37"]
+
+[ext_resource type="Script" uid="uid://c6fjrq85t25uu" path="res://scripts/ui/MainShell.gd" id="1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_topbar"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bottombar"]
+
+[node name="MainShell" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="TopBar" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 44.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_topbar")
+
+[node name="TopMargin" type="MarginContainer" parent="TopBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 6
+
+[node name="TopRow" type="HBoxContainer" parent="TopBar/TopMargin"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="StaminaLabel" type="Label" parent="TopBar/TopMargin/TopRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "體力 -/-"
+
+[node name="GoldLabel" type="Label" parent="TopBar/TopMargin/TopRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "金幣 -"
+
+[node name="ContentHost" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 44.0
+offset_bottom = -77.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="TabSubViewportContainer" type="SubViewportContainer" parent="ContentHost"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+stretch = true
+
+[node name="TabSubViewport" type="SubViewport" parent="ContentHost/TabSubViewportContainer"]
+unique_name_in_owner = true
+disable_3d = true
+transparent_bg = true
+handle_input_locally = true
+size = Vector2i(360, 640)
+render_target_update_mode = 2
+
+[node name="BottomBar" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -65.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_bottombar")
+
+[node name="BottomBg" type="TextureRect" parent="BottomBar"]
+unique_name_in_owner = true
+z_index = -20
+layout_mode = 2
+mouse_filter = 2
+
+[node name="BotMargin" type="MarginContainer" parent="BottomBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 2
+
+[node name="TabRow" type="HBoxContainer" parent="BottomBar/BotMargin"]
+layout_mode = 2
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="TabBattle" type="Button" parent="BottomBar/BotMargin/TabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 48)
+layout_mode = 2
+focus_mode = 0
+
+[node name="TabPet" type="Button" parent="BottomBar/BotMargin/TabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 48)
+layout_mode = 2
+focus_mode = 0
+
+[node name="TabHome" type="Button" parent="BottomBar/BotMargin/TabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 48)
+layout_mode = 2
+focus_mode = 0
+
+[node name="TabShop" type="Button" parent="BottomBar/BotMargin/TabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 48)
+layout_mode = 2
+focus_mode = 0
+
+[node name="TabSystem" type="Button" parent="BottomBar/BotMargin/TabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 48)
+layout_mode = 2
+focus_mode = 0
+
+[node name="TabSelectedBg" type="TextureRect" parent="BottomBar"]
+unique_name_in_owner = true
+visible = false
+z_index = -1
+layout_mode = 2
+mouse_filter = 2
+stretch_mode = 6

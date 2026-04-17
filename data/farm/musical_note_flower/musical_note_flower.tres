@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "musical_note_flower"
+display_name = "音符花"
+item_type = "material"
+short_desc = "節奏感十足的花材，常作為表演系配方素材。"
+tags = PackedStringArray("crop")

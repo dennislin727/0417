@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "soul_silk_ethereal_robe"
+display_name = "靈魂蠶絲長袍"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "完全由靈力編織的長袍。衣服邊緣模糊如霧，整體散發著淡淡的青藍色幽光，背後會留下一道長長的彩虹色粒子殘影。"
+tags = PackedStringArray("equip", "top", "cosmetic")

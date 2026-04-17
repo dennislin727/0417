@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "aurora_dew"
+display_name = "極光露水"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一顆碩大飽滿的水滴，懸浮在空中。水滴內部流動著翠綠、湛藍與魅紫色的動態光影。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

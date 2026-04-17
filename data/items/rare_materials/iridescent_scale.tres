@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "iridescent_scale"
+display_name = "虹彩鱗片"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一片厚實的、盾牌形狀的龍鱗。比例縮短，看起來像是一片圓潤的指甲蓋。表面會隨著角度變換紅、綠、藍三種顏色。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

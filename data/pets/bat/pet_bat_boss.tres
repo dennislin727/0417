@@ -1,0 +1,60 @@
+[gd_resource type="Resource" script_class="PetResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/PetResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pet_id = "bat/pet_bat_boss"
+display_name = "寒冰蝙蝠王"
+attribute = "water"
+personality = "steady"
+species = "bat"
+rarity = "special"
+base_stats = {
+"atk": 72,
+"crit_damage": 1.55,
+"crit_rate": 0.12,
+"def": 30,
+"hp": 360,
+"speed": 108
+}
+normal_attack = {
+"coefficient": 1.0,
+"id": "water_basic",
+"name": "王權冰牙",
+"priority": "medium",
+"range_type": "ranged",
+"speed_profile": "fast"
+}
+skill_active = {
+"cooldown_sec": 14.0,
+"damage_multiplier": 1.85,
+"debuff": {
+"duration_sec": 2.5,
+"type": "freeze"
+},
+"description": "凍結",
+"name": "霜冠領域",
+"skill_id": "water_ult_001",
+"tags": ["cc"],
+"targeting": "double"
+}
+skill_passive = {
+"description": "",
+"name": "",
+"skill_id": "",
+"tags": []
+}
+drop_table = [{"item_id": "pet_essence_bat_001", "quantity_max": 4, "quantity_min": 2, "weight": 100}]
+evolution_id = ""
+evolution_branch_ids = []
+is_final_form = true
+sprite_frames_path = "res://data/temp_frames/temp_pet02_frames.tres"
+animation_profile = {
+"attack_frames": 6,
+"death_frames": 6,
+"fps": 10,
+"hit_frames": 3,
+"idle_frames": 4,
+"special_frames": 5
+}

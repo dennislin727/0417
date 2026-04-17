@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "king_slime_crown"
+display_name = "史萊姆國王冠"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "以金色齒輪為基底，頂端坐著一隻隨心跳規律跳動的小史萊姆，充滿動感。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

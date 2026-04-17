@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_storm_echo_aviator"
+display_name = "鐵匠：風暴共鳴夾克"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "wind_bubble"
+}, {
+"amount": 1,
+"item_id": "emerald_cicada_wing"
+}, {
+"amount": 1,
+"item_id": "echo_shell"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "storm_echo_aviator"
+}]
+unlock_item_ids = PackedStringArray()

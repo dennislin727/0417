@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_soul_silk_ethereal_robe"
+display_name = "鐵匠：靈魂蠶絲長袍"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "soul_ember"
+}, {
+"amount": 1,
+"item_id": "rainbow_silk"
+}, {
+"amount": 1,
+"item_id": "mist_spider_silk"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "soul_silk_ethereal_robe"
+}]
+unlock_item_ids = PackedStringArray()

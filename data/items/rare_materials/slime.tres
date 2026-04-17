@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "slime"
+display_name = "史萊姆"
+rarity = "common"
+item_type = "material"
+stack_limit = 999
+short_desc = "黏稠而帶彈性的生物素材，常用於再生與恢復類配方。"
+tags = PackedStringArray("monster_drop", "craft_material")

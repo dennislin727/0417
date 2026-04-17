@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "rainbow_silk"
+display_name = "彩虹蠶絲"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一團蓬鬆、像雲朵般的絲線，雖然體積小卻有明顯的彩虹色譜環繞。絲線末端微微翹起，像貓咪的尾巴一樣捲曲。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

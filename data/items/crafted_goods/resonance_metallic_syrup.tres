@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "resonance_metallic_syrup"
+display_name = "共鳴糖漿"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：金屬花 + 回聲貝殼。質地像液態水銀，入口卻是金屬薄荷味，能感覺手臂肌肉在高頻微顫，出招快如閃電。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

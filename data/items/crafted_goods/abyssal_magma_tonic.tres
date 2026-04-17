@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "abyssal_magma_tonic"
+display_name = "深海補品"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：岩漿種子 + 深海螢石。墨藍色液體透著橘紅微光，來自極端環境的能量能讓你像深海岩石般難以被擊倒。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "sunflare_adrenaline"
+display_name = "燃燒萃取液"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：太陽花瓣 + 熔岩之淚。藥水像一團液態火焰，入口溫熱，能短時間內大幅強化肌肉力量與攻擊輸出。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

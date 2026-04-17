@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/battle/skill_fx/SkillFxAnimTracksResource.gd" id="1_tracks"]
+
+[resource]
+script = ExtResource("1_tracks")
+telegraph_sec = 0.0
+cast_sec = 0.0
+impact_sec = 0.0
+track_modulate = Color(1, 1, 1, 1)
+render_z_index = 28

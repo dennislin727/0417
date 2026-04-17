@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_flower_seed_swap"
+display_name = "花店：素材換種子"
+shop_type = "flower"
+input_items = [{
+"amount": 2,
+"item_id": "ice_flower"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "seed_honey_bloom"
+}]
+unlock_item_ids = PackedStringArray()

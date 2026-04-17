@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_thorn_gear_pulse_oil"
+display_name = "甜點店：機音律動油"
+shop_type = "dessert"
+input_items = [{
+"amount": 1,
+"item_id": "thorn_heart"
+}, {
+"amount": 1,
+"item_id": "metal_flower"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "thorn_gear_pulse_oil"
+}]
+unlock_item_ids = PackedStringArray()

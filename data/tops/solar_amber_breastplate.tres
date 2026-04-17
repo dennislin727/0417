@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "solar_amber_breastplate"
+display_name = "太陽琥珀胸甲"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "胸口是鑲嵌葉脈的碩大琥珀，外殼由鋼管加固，散發著永恆溫暖的正午陽光感。"
+tags = PackedStringArray("equip", "top", "cosmetic")

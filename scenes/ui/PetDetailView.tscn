@@ -1,0 +1,130 @@
+[gd_scene load_steps=3 format=3 uid="uid://1uu1w6collnp"]
+
+[ext_resource type="Script" uid="uid://dvbavhuhvawcb" path="res://scripts/ui/pet/PetDetailView.gd" id="1"]
+[ext_resource type="Script" uid="uid://bkngdaaabylvw" path="res://scripts/ui/pet/PetExpBar.gd" id="2"]
+
+[node name="PetDetailView" type="Control"]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="TopBar" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="VBox/TopBar"]
+layout_mode = 2
+text = "返回"
+
+[node name="HeaderRow" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SpriteWrap" type="Control" parent="VBox/HeaderRow"]
+custom_minimum_size = Vector2(88, 88)
+layout_mode = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="VBox/HeaderRow/SpriteWrap"]
+position = Vector2(44, 44)
+
+[node name="InfoBlock" type="VBoxContainer" parent="VBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="NameLabel" type="Label" parent="VBox/HeaderRow/InfoBlock"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "名稱"
+
+[node name="NicknameLabel" type="Label" parent="VBox/HeaderRow/InfoBlock"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7, 0.75, 0.85, 1)
+text = "暱稱"
+
+[node name="ExpBar" type="Control" parent="VBox/HeaderRow/InfoBlock"]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+size_flags_horizontal = 3
+script = ExtResource("2")
+
+[node name="StarRow" type="HBoxContainer" parent="VBox/HeaderRow/InfoBlock"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StarLineLabel" type="Label" parent="VBox/HeaderRow/InfoBlock/StarRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 14
+text = "星級：★1"
+
+[node name="StrengthenButton" type="Button" parent="VBox/HeaderRow/InfoBlock/StarRow"]
+layout_mode = 2
+text = "升星"
+
+[node name="BattleBonusHint" type="Label" parent="VBox/HeaderRow/InfoBlock"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.65, 0.72, 0.82, 1)
+theme_override_font_sizes/font_size = 11
+autowrap_mode = 3
+
+[node name="EvolutionButton" type="Button" parent="VBox"]
+layout_mode = 2
+text = "進化預覽"
+
+[node name="DetailsScroll" type="ScrollContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="DetailsInner" type="VBoxContainer" parent="VBox/DetailsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="StoryLabel" type="Label" parent="VBox/DetailsScroll/DetailsInner"]
+layout_mode = 2
+text = "故事"
+autowrap_mode = 3
+
+[node name="SkillSection" type="Label" parent="VBox/DetailsScroll/DetailsInner"]
+layout_mode = 2
+text = "技能"
+autowrap_mode = 3
+
+[node name="Footer" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+alignment = 2
+
+[node name="ReleaseButton" type="Button" parent="VBox/Footer"]
+layout_mode = 2
+text = "放生"
+
+[node name="ConfirmRelease" type="ConfirmationDialog" parent="."]
+title = "放生確認"
+ok_button_text = "確定"
+cancel_button_text = "取消"
+
+[node name="ConfirmStarUpgrade" type="ConfirmationDialog" parent="."]
+title = "升星"
+ok_button_text = "確認"
+dialog_text = "確認升星嗎？"
+cancel_button_text = "取消"
+
+[node name="StarUpgradeMessage" type="AcceptDialog" parent="."]
+title = "升星"
+ok_button_text = "確定"

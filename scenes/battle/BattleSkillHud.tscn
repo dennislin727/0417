@@ -1,0 +1,38 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8k2skillhud01"]
+
+[ext_resource type="PackedScene" uid="uid://n11v3gd8ci0c" path="res://scenes/battle/BattleSkillSlot.tscn" id="1_slot"]
+
+[node name="SkillHudLayer" type="CanvasLayer"]
+layer = 32
+
+[node name="SkillHudRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="SkillSlotLeft" parent="SkillHudRoot" instance=ExtResource("1_slot")]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 548.0
+offset_right = 116.0
+offset_bottom = 656.0
+
+[node name="SkillSlotMid" parent="SkillHudRoot" instance=ExtResource("1_slot")]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 548.0
+offset_right = 232.0
+offset_bottom = 656.0
+ui_slot_index = 1
+
+[node name="SkillSlotRight" parent="SkillHudRoot" instance=ExtResource("1_slot")]
+layout_mode = 0
+offset_left = 244.0
+offset_top = 548.0
+offset_right = 348.0
+offset_bottom = 656.0
+ui_slot_index = 2

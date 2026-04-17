@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "starfall_gravity_halo"
+display_name = "星隕引力光環"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "懸浮在頭頂的黑色光圈，中心有五角星晶體自轉，背景閃爍著神祕的紫色星屑。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

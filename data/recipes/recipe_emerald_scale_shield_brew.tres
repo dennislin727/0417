@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_emerald_scale_shield_brew"
+display_name = "甜點店：守護盾水"
+shop_type = "dessert"
+input_items = [{
+"amount": 1,
+"item_id": "emerald_stone_flower"
+}, {
+"amount": 1,
+"item_id": "iridescent_scale"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "emerald_scale_shield_brew"
+}]
+unlock_item_ids = PackedStringArray()

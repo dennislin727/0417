@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_crown_forge"
+display_name = "鐵匠：紅寶石王冠"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "item_ruby"
+}, {
+"amount": 3,
+"item_id": "honey_bloom"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "item_crown"
+}]
+unlock_item_ids = PackedStringArray("item_ruby")

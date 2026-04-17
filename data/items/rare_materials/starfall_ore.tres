@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "starfall_ore"
+display_name = "星隕礦石"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一塊黑色的圓形礦石，但其中一面像被切開的西瓜，露出內部金黃色的星砂，中心甚至還埋著一顆五角星形狀的小晶體。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material", "ore")

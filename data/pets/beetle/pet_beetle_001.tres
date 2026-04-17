@@ -1,0 +1,60 @@
+[gd_resource type="Resource" script_class="PetResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/PetResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pet_id = "beetle/pet_beetle_001"
+display_name = "翡翠甲蟲"
+attribute = "wood"
+personality = "steady"
+species = "beetle"
+rarity = "base"
+base_stats = {
+"atk": 52,
+"crit_damage": 1.5,
+"crit_rate": 0.08,
+"def": 28,
+"hp": 340,
+"speed": 96
+}
+normal_attack = {
+"coefficient": 1.0,
+"id": "wood_basic",
+"name": "甲殼衝擊",
+"priority": "medium",
+"range_type": "melee",
+"speed_profile": "standard"
+}
+skill_active = {
+"cooldown_sec": 17.0,
+"damage_multiplier": 1.75,
+"debuff": {
+"duration_sec": 3.0,
+"type": "poison"
+},
+"description": "中毒",
+"name": "紫霧瀰散",
+"skill_id": "wood_ult_001",
+"tags": [],
+"targeting": "area"
+}
+skill_passive = {
+"description": "",
+"name": "",
+"skill_id": "",
+"tags": []
+}
+drop_table = [{"item_id": "pet_essence_beetle_001", "quantity_max": 2, "quantity_min": 1, "weight": 100}]
+evolution_id = ""
+evolution_branch_ids = []
+is_final_form = false
+sprite_frames_path = "res://data/temp_frames/temp_pet03_frames.tres"
+animation_profile = {
+"attack_frames": 6,
+"death_frames": 6,
+"fps": 10,
+"hit_frames": 3,
+"idle_frames": 4,
+"special_frames": 5
+}

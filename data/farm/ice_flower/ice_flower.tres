@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "ice_flower"
+display_name = "冰晶花"
+item_type = "material"
+short_desc = "從寒地採集來的花材，能在花店與甜點店加工。"
+tags = PackedStringArray("crop")

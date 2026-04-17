@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "steel_thorn_mask"
+display_name = "鋼鐵荊棘假面"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "銀灰色藤蔓交織而成的假面，一側點綴著草莓質感的紅色愛心，冷酷中帶著 Q 萌。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

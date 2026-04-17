@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FarmCropResource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/FarmCropResource.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/items/seed/steel_vine.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+crop_id = "crop_steel_vine"
+display_name = "鋼鐵藤蔓"
+seed_item_id = "seed_steel_vine"
+output_item_id = "steel_vine"
+mature_texture = ExtResource("2")
+mom_hint = "它的根莖很粗壯，媽媽統一說:不可以!"
+stage_durations_sec = PackedInt32Array(1, 12, 1)
+yield_min = 1
+yield_max = 2

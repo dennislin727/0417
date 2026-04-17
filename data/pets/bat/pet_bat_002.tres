@@ -1,0 +1,60 @@
+[gd_resource type="Resource" script_class="PetResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/PetResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+pet_id = "bat/pet_bat_002"
+display_name = "急凍蝙蝠"
+attribute = "water"
+personality = "steady"
+species = "bat"
+rarity = "evolved_1"
+base_stats = {
+"atk": 62,
+"crit_damage": 1.5,
+"crit_rate": 0.11,
+"def": 26,
+"hp": 320,
+"speed": 105
+}
+normal_attack = {
+"coefficient": 1.0,
+"id": "water_basic",
+"name": "冰牙突襲",
+"priority": "medium",
+"range_type": "ranged",
+"speed_profile": "fast"
+}
+skill_active = {
+"cooldown_sec": 15.0,
+"damage_multiplier": 1.75,
+"debuff": {
+"duration_sec": 2.0,
+"type": "freeze"
+},
+"description": "凍結",
+"name": "寒霜波紋",
+"skill_id": "water_ult_001",
+"tags": ["cc"],
+"targeting": "double"
+}
+skill_passive = {
+"description": "",
+"name": "",
+"skill_id": "",
+"tags": []
+}
+drop_table = [{"item_id": "pet_essence_bat_001", "quantity_max": 2, "quantity_min": 1, "weight": 100}]
+evolution_id = "bat/pet_bat_003"
+evolution_branch_ids = []
+is_final_form = false
+sprite_frames_path = "res://data/temp_frames/temp_pet02_frames.tres"
+animation_profile = {
+"attack_frames": 6,
+"death_frames": 6,
+"fps": 10,
+"hit_frames": 3,
+"idle_frames": 4,
+"special_frames": 5
+}

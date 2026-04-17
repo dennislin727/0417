@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "frost_fire_harmony_dew"
+display_name = "冷熱和諧露"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：冰晶花 + 火焰松果。同時具有極寒與極熱性質的奇特藥水，瓶中冷氣與熱浪交織。喝下後能平衡身體代謝，使身體運作效率達到極致。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

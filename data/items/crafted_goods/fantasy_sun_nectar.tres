@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "fantasy_sun_nectar"
+display_name = "幻日聖蜜"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：幻想花 + 太陽花瓣。散發著夢幻粉色與金色光芒的黏稠甜蜜。結合了魔法植物的靈性與太陽的生命力，能大幅撐起團隊的防禦體系。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

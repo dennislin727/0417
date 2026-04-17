@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_sunflare_adrenaline"
+display_name = "甜點店：燃燒萃取液"
+shop_type = "dessert"
+input_items = [{
+"amount": 1,
+"item_id": "sun_petal"
+}, {
+"amount": 1,
+"item_id": "lava_tear"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "sunflare_adrenaline"
+}]
+unlock_item_ids = PackedStringArray()

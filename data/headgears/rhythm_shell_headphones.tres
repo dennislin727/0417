@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "rhythm_shell_headphones"
+display_name = "節奏貝殼耳機"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "兩個圓潤的粉橘色海螺覆蓋在耳朵位置，耳機架由花莖彎曲而成，貝殼口冒出藍色音圈。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

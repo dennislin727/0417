@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_phantom_wind_nectar"
+display_name = "甜點店：急速露露"
+shop_type = "dessert"
+input_items = [{
+"amount": 1,
+"item_id": "fantasy_flower"
+}, {
+"amount": 1,
+"item_id": "emerald_cicada_wing"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "phantom_wind_nectar"
+}]
+unlock_item_ids = PackedStringArray()

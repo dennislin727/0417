@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "ancient_sun_goggles"
+display_name = "陽光琥珀探險鏡"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "鏡片由金琥珀製成，側邊裝飾著燃燒羽毛般的太陽花瓣，流動著溫暖的金光。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

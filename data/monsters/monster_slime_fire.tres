@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="MonsterResource" load_steps=2 format=3 uid="uid://ig5jdx57kekx"]
+
+[ext_resource type="Script" uid="uid://bjtywg5m5slus" path="res://resources/MonsterResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+monster_id = "monster_slime_fire"
+display_name = "火焰史萊姆"
+attribute = "fire"
+base_stats = {
+"atk": 62,
+"crit_damage": 1.5,
+"crit_rate": 0.05,
+"def": 10,
+"hp": 780,
+"speed": 90
+}
+skills = Array[Dictionary]([{
+"coefficient": 1.0,
+"name": "黏液火球",
+"skill_id": "monster_fire_basic",
+"tags": []
+}])
+sprite_frames_path = ""
+is_boss = false
+sealable = true
+seal_hp_threshold = 0.35
+base_capture_rate = 0.35
+capture_pet_resource_path = "res://data/pets/squirrel/pet_squirrel_001.tres"
+boss_flags = {
+"has_cut_in": true,
+"has_special_windup": true,
+"interruptible_by_cc_ultimate": true
+}

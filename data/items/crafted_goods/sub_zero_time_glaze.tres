@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "sub_zero_time_glaze"
+display_name = "冰鎮凍露"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：冰晶花 + 時光砂。藥水瓶外結著一層霜，喉嚨冰涼，身體周圍會出現微小齒輪與雪花，使招式銜接如行雲流水。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

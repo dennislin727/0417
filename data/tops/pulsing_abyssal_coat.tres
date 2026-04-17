@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "pulsing_abyssal_coat"
+display_name = "脈動深海大衣"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "深靛藍色的長大衣。內部鑲嵌著多顆發光的螢石與月光石，右胸口的脈動核心會讓整件大衣的燈泡交替發光，像深海生物一般。"
+tags = PackedStringArray("equip", "top", "cosmetic")

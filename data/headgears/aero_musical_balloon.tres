@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "aero_musical_balloon"
+display_name = "音之風之氣球"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "一顆懸浮在頭頂的音符狀半透明氣球，氣球兩側有一對不停拍動的風之翅膀。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

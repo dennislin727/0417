@@ -1,0 +1,82 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/evolution/EvolutionAnimController.gd" id="1"]
+
+[node name="EvolutionRitualScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+overlay_path = NodePath("Overlay")
+flicker_shadow_path = NodePath("FlickerShadow")
+particles_path = NodePath("BurstParticles")
+reveal_sprite_path = NodePath("RevealPet")
+choice_panel_path = NodePath("ChoicePanel")
+standard_button_path = NodePath("ChoicePanel/Margin/VBox/ChoiceButtons/StandardButton")
+special_button_path = NodePath("ChoicePanel/Margin/VBox/ChoiceButtons/SpecialButton")
+
+[node name="Overlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 360.0
+offset_bottom = 640.0
+color = Color(0, 0, 0, 1)
+
+[node name="FlickerShadow" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 360.0
+offset_bottom = 640.0
+color = Color(0.1, 0.1, 0.1, 1)
+
+[node name="RevealPet" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(180, 330)
+
+[node name="BurstParticles" type="GPUParticles2D" parent="."]
+position = Vector2(180, 330)
+amount = 120
+lifetime = 0.6
+one_shot = true
+explosiveness = 1.0
+emitting = false
+
+[node name="ChoicePanel" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 32.0
+offset_top = 240.0
+offset_right = 328.0
+offset_bottom = 380.0
+
+[node name="Margin" type="MarginContainer" parent="ChoicePanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="ChoicePanel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="ChoicePanel/Margin/VBox"]
+layout_mode = 2
+text = "選擇進化路線"
+horizontal_alignment = 1
+
+[node name="ChoiceButtons" type="HBoxContainer" parent="ChoicePanel/Margin/VBox"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 10
+
+[node name="StandardButton" type="Button" parent="ChoicePanel/Margin/VBox/ChoiceButtons"]
+layout_mode = 2
+text = "標準"
+
+[node name="SpecialButton" type="Button" parent="ChoicePanel/Margin/VBox/ChoiceButtons"]
+layout_mode = 2
+text = "特殊"

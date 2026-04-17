@@ -1,0 +1,252 @@
+[gd_scene load_steps=14 format=3 uid="uid://b3f5pb6r6k5q0"]
+
+[ext_resource type="Script" uid="uid://cmcmqt6eeaobs" path="res://scripts/HomesteadScene.gd" id="1_0w1n5"]
+[ext_resource type="Texture2D" uid="uid://2ey4tfonrse8" path="res://assets/ui/homestead_bg.png" id="2_i5y04"]
+[ext_resource type="Script" uid="uid://dqkm4rdnfuibo" path="res://scripts/FarmGrid.gd" id="2_q2x7h"]
+[ext_resource type="Script" uid="uid://b6nvj0yob0a8y" path="res://scripts/BuffSystem.gd" id="4_4eym0"]
+[ext_resource type="Script" uid="uid://cijfcvb5j874m" path="res://scripts/PetInteractionController.gd" id="5_3d6qw"]
+[ext_resource type="Texture2D" uid="uid://chha5b0godp4e" path="res://assets/ui/warehouse_btn.png" id="5_xgifd"]
+[ext_resource type="SpriteFrames" path="res://assets/items/seed/sapling/sapling_frames.tres" id="6_1vhg5"]
+[ext_resource type="FontFile" uid="uid://de4gw6p2lunjg" path="res://assets/ui/PixelFont.ttf" id="10_font"]
+[ext_resource type="PackedScene" uid="uid://bt8t2n6uwbvmi" path="res://scenes/farm/FarmPlantSlot.tscn" id="12_plant_slot"]
+[ext_resource type="PackedScene" uid="uid://c2kofacqm14h6" path="res://scenes/npc/MomNpc.tscn" id="13_npc_mom_scene"]
+[ext_resource type="PackedScene" uid="uid://dt6jdnus2m1ws" path="res://scenes/ui/WarehouseBagPanel.tscn" id="14_bag_panel"]
+[ext_resource type="PackedScene" uid="uid://bv8jd58kflqcb" path="res://scenes/ui/HomesteadPetPlacePanel.tscn" id="15_pet_place"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_topbar"]
+
+[node name="HomesteadScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0w1n5")
+grant_demo_seed_inventory = true
+
+[node name="MainBg" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_i5y04")
+stretch_mode = 1
+
+[node name="WarehouseBtn" type="TextureButton" parent="MainBg"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 227.0
+offset_top = 211.0
+offset_right = 362.0
+offset_bottom = 346.0
+pivot_offset = Vector2(127, 173)
+texture_normal = ExtResource("5_xgifd")
+stretch_mode = 5
+
+[node name="PetPlaceBtn" type="Button" parent="MainBg"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 292.0
+offset_top = 552.0
+offset_right = 355.0
+offset_bottom = 574.0
+focus_mode = 0
+theme_override_fonts/font = ExtResource("10_font")
+theme_override_font_sizes/font_size = 11
+text = "展示寵物"
+
+[node name="CallMomBtn" type="Button" parent="MainBg"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 232.0
+offset_top = 348.0
+offset_right = 332.0
+offset_bottom = 388.0
+focus_mode = 0
+theme_override_fonts/font = ExtResource("10_font")
+theme_override_font_sizes/font_size = 12
+text = "叫媽媽"
+
+[node name="FarmWorld" type="Node2D" parent="MainBg"]
+position = Vector2(75, 271)
+
+[node name="FarmGrid" type="Node2D" parent="MainBg/FarmWorld"]
+unique_name_in_owner = true
+script = ExtResource("2_q2x7h")
+batch_full_farm_wave_gap_sec = 0.41
+seed_scatter_sfx_duration_sec = 0.4
+harvest_swipe_radius = 34.0
+sapling_sprite_frames = ExtResource("6_1vhg5")
+mature_scale = Vector2(0.6, 0.6)
+seed_scatter_scale = 0.8
+mature_stem_min = 4
+stem_spread_x = 26.0
+stem_spread_y = 15.0
+mature_stem_scale_min = 0.72
+mature_stem_scale_max = 0.96
+stem_positions = PackedVector2Array(6, 14, 26, 8, 46, 14, 18, 24, 72, 8, 92, 2, 112, 8, 84, 18, 4, 44, 24, 38, 44, 44, 16, 54, 74, 38, 94, 32, 114, 38)
+
+[node name="Grid" type="Node2D" parent="MainBg/FarmWorld/FarmGrid"]
+unique_name_in_owner = true
+position = Vector2(-1, -5)
+
+[node name="PlantSlot1" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(37, 26)
+slot_order = 1
+
+[node name="PlantSlot2" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(8, 37)
+slot_order = 2
+
+[node name="PlantSlot3" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(38, 39)
+slot_order = 3
+
+[node name="PlantSlot4" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(-15, 57)
+slot_order = 4
+
+[node name="PlantSlot5" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(98, 37)
+slot_order = 5
+
+[node name="PlantSlot6" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(79, 47)
+slot_order = 6
+
+[node name="PlantSlot7" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(119, 44)
+slot_order = 7
+
+[node name="PlantSlot8" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(40, 69)
+slot_order = 8
+
+[node name="PlantSlot9" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(18, 78)
+slot_order = 9
+
+[node name="PlantSlot10" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(62, 75)
+slot_order = 10
+
+[node name="PlantSlot11" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(98, 53)
+slot_order = 11
+
+[node name="PlantSlot12" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(-38, 51)
+slot_order = 12
+
+[node name="PlantSlot13" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(-59, 61)
+slot_order = 13
+
+[node name="PlantSlot14" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(-36, 66)
+slot_order = 14
+
+[node name="PlantSlot15" parent="MainBg/FarmWorld/FarmGrid/Grid" instance=ExtResource("12_plant_slot")]
+position = Vector2(43, 85)
+slot_order = 15
+
+[node name="TopBar" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 50.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_topbar")
+
+[node name="MarginContainer" type="MarginContainer" parent="TopBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="PetArea" type="Node2D" parent="."]
+position = Vector2(192, 26)
+
+[node name="Pet_1" type="AnimatedSprite2D" parent="PetArea"]
+position = Vector2(-108, 404)
+
+[node name="Pet_2" type="AnimatedSprite2D" parent="PetArea"]
+position = Vector2(85, 368)
+
+[node name="Pet_3" type="AnimatedSprite2D" parent="PetArea"]
+position = Vector2(-20, 316)
+
+[node name="Pet_4" type="AnimatedSprite2D" parent="PetArea"]
+position = Vector2(33, 220)
+
+[node name="Pet_5" type="AnimatedSprite2D" parent="PetArea"]
+position = Vector2(-123, 207)
+
+[node name="PetMoreBtn" type="Button" parent="PetArea"]
+unique_name_in_owner = true
+offset_left = -32.0
+offset_top = 36.0
+offset_right = 40.0
+offset_bottom = 64.0
+focus_mode = 0
+
+[node name="PetInteractionController" type="Node2D" parent="."]
+script = ExtResource("5_3d6qw")
+pet_container_path = NodePath("../PetArea")
+
+[node name="HintLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.696
+anchor_bottom = 0.696
+offset_left = 3.0
+offset_top = -10.44
+offset_right = 101.0
+offset_bottom = 12.56
+grow_horizontal = 2
+grow_vertical = 0
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="BuffSystem" type="Node" parent="."]
+script = ExtResource("4_4eym0")
+
+[node name="MomNpc" parent="." instance=ExtResource("13_npc_mom_scene")]
+visible = false
+z_index = 2
+position = Vector2(166, 259)
+scale = Vector2(0.875, 0.875)
+
+[node name="AnimatedSprite2D" parent="MomNpc" index="0"]
+frame_progress = 0.939952
+metadata/_edit_lock_ = true
+
+[node name="WarehouseBagPanel" parent="." instance=ExtResource("14_bag_panel")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 6.0
+offset_top = 124.0
+offset_right = 208.0
+offset_bottom = 368.0
+
+[node name="HomesteadPetPlacePanel" parent="." instance=ExtResource("15_pet_place")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 6.0
+offset_top = 113.0
+offset_right = 208.0
+offset_bottom = 385.0
+
+[editable path="MomNpc"]

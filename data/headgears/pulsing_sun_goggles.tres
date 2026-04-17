@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "pulsing_sun_goggles"
+display_name = "脈動太陽單鏡"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "金色邊框的單眼護目鏡，鏡片是發光的琥珀。鏡框側邊連接個微型的機械心臟（脈動核心），會隨著呼吸節奏律動。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "crystal_vine_glaze"
+display_name = "翠鑽蔓延汁"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：玻璃草 + 鋼鐵藤蔓。呈現半透明灰色且帶有虹彩邊緣的藥水。雖然看起來脆弱如玻璃，實際上卻具備鋼鐵的延展性，能為全員提供全面的生命保護。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "rainbow_silk_fizz"
+display_name = "蘇打甘露"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：幻想花 + 彩虹蠶絲。瓶中會不斷冒出彩虹色氣泡，喝下後腳下步步生花，療癒光芒會持續籠罩全體隊員。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

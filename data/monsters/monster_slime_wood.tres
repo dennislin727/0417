@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="MonsterResource" load_steps=2 format=3 uid="uid://xocpb4m4gl2b"]
+
+[ext_resource type="Script" uid="uid://bjtywg5m5slus" path="res://resources/MonsterResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+monster_id = "monster_slime_wood"
+display_name = "苔木史萊姆"
+attribute = "wood"
+base_stats = {
+"atk": 65,
+"crit_damage": 1.5,
+"crit_rate": 0.05,
+"def": 8,
+"hp": 720,
+"speed": 88
+}
+skills = Array[Dictionary]([{
+"coefficient": 1.0,
+"name": "藤蔓重擊",
+"skill_id": "monster_wood_basic",
+"tags": []
+}, {
+"cooldown_sec": 14.0,
+"damage_multiplier": 1.6,
+"debuff": {
+"duration_sec": 2.0,
+"type": "root"
+},
+"name": "根鬚纏鎖",
+"skill_id": "monster_wood_ultimate",
+"tags": ["ultimate", "cc"],
+"windup_sec": 0.6
+}])
+sprite_frames_path = ""
+is_boss = false
+sealable = true
+seal_hp_threshold = 0.35
+base_capture_rate = 0.35
+capture_pet_resource_path = "res://data/pets/squirrel/pet_squirrel_001.tres"
+boss_flags = {
+"has_cut_in": true,
+"has_special_windup": true,
+"interruptible_by_cc_ultimate": true
+}

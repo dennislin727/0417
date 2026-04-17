@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "dream_fire_burst_powder"
+display_name = "爆發鬆餅粉"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：火焰松果 + 夢境蛾。調製成飲料後飲用，瞳孔會閃爍紫紅色火焰，每一次揮砍都會帶出強大的虛擬熱浪。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "thorn_gear_pulse_oil"
+display_name = "機音律動油"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：荊棘之心 + 金屬花。帶有紅色反光的銀色藥水。荊棘之心的生命跳動感與金屬花的齒輪轉動感產生共鳴，能持續修復身體的細小損傷。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

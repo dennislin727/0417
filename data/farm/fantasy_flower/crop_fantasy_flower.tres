@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FarmCropResource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://resources/FarmCropResource.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/items/seed/fantasy_flower.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+crop_id = "crop_fantasy_flower"
+display_name = "幻想花"
+seed_item_id = "seed_fantasy_flower"
+output_item_id = "fantasy_flower"
+mature_texture = ExtResource("2")
+mom_hint = "花粉能讓美夢成真，兒子有想送的朋友吧!"
+stage_durations_sec = PackedInt32Array(1, 9, 1)
+yield_min = 1
+yield_max = 2

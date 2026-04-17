@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "deep_sea_fluorite"
+display_name = "深海螢石"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一組由三顆大小不一、圓圓的晶體簇擁而成的礦石。主體是深邃的靛藍色，每個晶體中心都像是有個發光的小燈泡。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material", "ore")

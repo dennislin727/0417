@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "storm_echo_aviator"
+display_name = "風暴共鳴夾克"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "極其輕便的短夾克。背後有一對由風構成的巨大翅膀，領口處有回聲貝殼製成的擴音裝置，會隨著跑動發出低頻的嗡鳴聲。"
+tags = PackedStringArray("equip", "top", "cosmetic")

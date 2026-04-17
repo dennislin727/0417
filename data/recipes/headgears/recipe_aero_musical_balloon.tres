@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_aero_musical_balloon"
+display_name = "鐵匠：音之風之氣球"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "musical_note_flower"
+}, {
+"amount": 1,
+"item_id": "wind_bubble"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "aero_musical_balloon"
+}]
+unlock_item_ids = PackedStringArray()

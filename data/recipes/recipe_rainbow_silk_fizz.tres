@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_rainbow_silk_fizz"
+display_name = "甜點店：蘇打甘露"
+shop_type = "dessert"
+input_items = [{
+"amount": 1,
+"item_id": "fantasy_flower"
+}, {
+"amount": 1,
+"item_id": "rainbow_silk"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "rainbow_silk_fizz"
+}]
+unlock_item_ids = PackedStringArray()

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_pulsing_abyssal_coat"
+display_name = "鐵匠：脈動深海大衣"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "pulsing_core"
+}, {
+"amount": 1,
+"item_id": "deep_sea_fluorite"
+}, {
+"amount": 1,
+"item_id": "moonlight_ore"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "pulsing_abyssal_coat"
+}]
+unlock_item_ids = PackedStringArray()

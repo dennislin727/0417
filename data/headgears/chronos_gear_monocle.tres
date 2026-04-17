@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "chronos_gear_monocle"
+display_name = "時光齒輪單眼鏡"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "銀灰色鏡框由齒輪構成，鏡片其實是一個微型沙漏，內部的金砂會緩緩流動。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

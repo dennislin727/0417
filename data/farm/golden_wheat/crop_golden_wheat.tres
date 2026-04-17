@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="FarmCropResource" load_steps=3 format=3 uid="uid://bx548jebtlkug"]
+
+[ext_resource type="Script" uid="uid://b1etjbxdh6l7k" path="res://resources/FarmCropResource.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/items/seed/golden_wheat.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+crop_id = "crop_golden_wheat"
+display_name = "黃金稻穗"
+seed_item_id = "seed_golden_wheat"
+output_item_id = "golden_wheat"
+mature_texture = ExtResource("2")
+mom_hint = "這讓媽媽想起了心儀的弗耶洛..."
+stage_durations_sec = PackedInt32Array(1, 3, 1)
+yield_min = 1
+yield_max = 3

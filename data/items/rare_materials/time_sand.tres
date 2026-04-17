@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "time_sand"
+display_name = "時光砂"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一個精緻的小沙漏浮現在空中，沙漏的玻璃外殼是圓滾滾的球形。內部砂礫如星辰般的亮金色。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

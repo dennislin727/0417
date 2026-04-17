@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "slime_cloud_diadem"
+display_name = "史萊姆雲朵皇冠"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "一團蓬鬆的彩虹色雲朵堆疊在頭上，正中央趴著一隻 Q 彈的史萊姆，史萊姆會隨著雲朵的縮放一起上下彈跳。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

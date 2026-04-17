@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "soul_ember"
+display_name = "靈魂餘燼"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一團像小幽靈般的青藍色火苗。火苗頂部尖尖的，底部圓嘟嘟，最可愛的是火苗中心有兩顆像芝麻般的黑眼睛。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "project": "Monster Road",
+    "source": "DESIGN_BIBLE.md section 17 dialogue A",
+    "stamina_cap_assumption": 45
+  },
+  "stamina": {
+    "cap": 45,
+    "regen": {
+      "points_per_5min": 1,
+      "points_per_hour": 12,
+      "points_per_day": 288
+    },
+    "normal_stage_cost": 3,
+    "normal_runs_per_day_natural_only": 96,
+    "time_to_full_from_zero_min": 225,
+    "overflow_free_offline_window_min": 225
+  },
+  "sweep": {
+    "daily_limit": null,
+    "cost_equals_normal": true,
+    "drop_rate_equals_normal": true
+  },
+  "combat": {
+    "target_ttk_neutral_sec": 18,
+    "ttk_recommended_range_sec": [
+      15,
+      25
+    ],
+    "avg_wave_duration_sec": [
+      22,
+      28
+    ],
+    "avg_battle_duration_3waves_sec": [
+      70,
+      90
+    ]
+  },
+  "atb": {
+    "basic_attack_cycle_sec": 2.4,
+    "ultimate_cycle_sec": 16,
+    "actions_per_pet_per_24s": 10,
+    "team_basic_actions_per_wave": 30,
+    "team_ultimate_actions_per_wave": 4.5,
+    "team_total_actions_per_wave": 34.5
+  },
+  "multipliers": {
+    "attribute_advantage": 1.2,
+    "attribute_disadvantage": 0.85,
+    "weather_bonus": 1.1,
+    "other_buffs_cap_bucket": 1.25,
+    "extreme_positive_total": 1.65,
+    "extreme_negative_total": 0.765
+  },
+  "growth_coefficients": {
+    "hp": {
+      "1": 1.0,
+      "2": 1.22,
+      "3": 1.49,
+      "4": 1.82,
+      "5": 2.22
+    },
+    "atk": {
+      "1": 1.0,
+      "2": 1.18,
+      "3": 1.39,
+      "4": 1.64,
+      "5": 1.94
+    }
+  },
+  "evolution": {
+    "essence_costs": {
+      "1_to_2": 10,
+      "2_to_3": 20,
+      "3_to_4": 30,
+      "4_to_5": 50
+    },
+    "to_3_star": {
+      "required_essence": 30,
+      "assumed_target_drop_rate": 0.25,
+      "expected_runs": 120,
+      "expected_stamina": 360,
+      "expected_days_focused": 1.25,
+      "expected_days_at_40pct_focus": 3.13
+    }
+  },
+  "debuff_durations_sec": {
+    "root": 2.0,
+    "freeze": 2.0,
+    "sleep": 3.0,
+    "silence": 2.0,
+    "burn": 3.0,
+    "night_bonus_sleep_and_silence": 2.0
+  },
+  "buff_rules": {
+    "same_type_stacking": "additive",
+    "cross_type_stacking": "multiplicative",
+    "gluttony_scope": "dessert_only",
+    "caps": {
+      "attack_bonus_ratio": 0.6,
+      "damage_reduction_ratio": 0.4,
+      "cc_extension_ratio": 0.5,
+      "crit_rate_ratio": 0.75
+    }
+  },
+  "pet_resource_samples": [
+    {
+      "pet_id": "pet_fire_001",
+      "name": "餘燼松鼠",
+      "attribute": "fire",
+      "rarity": "common",
+      "star": 1,
+      "hp": 310,
+      "atk": 58,
+      "def": 22,
+      "speed": 100,
+      "crit_rate": 0.1,
+      "crit_damage": 1.5,
+      "skill_cd_sec": 16,
+      "ult_multiplier": 1.8,
+      "debuff_type": "burn",
+      "debuff_duration_sec": 3.0
+    },
+    {
+      "pet_id": "pet_water_001",
+      "name": "寒冰蝙蝠",
+      "attribute": "water",
+      "rarity": "common",
+      "star": 1,
+      "hp": 295,
+      "atk": 56,
+      "def": 24,
+      "speed": 102,
+      "crit_rate": 0.1,
+      "crit_damage": 1.5,
+      "skill_cd_sec": 16,
+      "ult_multiplier": 1.7,
+      "debuff_type": "freeze",
+      "debuff_duration_sec": 2.0
+    },
+    {
+      "pet_id": "pet_wood_001",
+      "name": "翡翠甲蟲",
+      "attribute": "wood",
+      "rarity": "common",
+      "star": 1,
+      "hp": 340,
+      "atk": 52,
+      "def": 28,
+      "speed": 96,
+      "crit_rate": 0.08,
+      "crit_damage": 1.5,
+      "skill_cd_sec": 17,
+      "ult_multiplier": 1.75,
+      "debuff_type": "poison",
+      "debuff_duration_sec": 3.0
+    }
+  ]
+}

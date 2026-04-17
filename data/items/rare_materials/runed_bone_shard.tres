@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "runed_bone_shard"
+display_name = "符文骨片"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "一塊被磨平稜角的長方形小骨頭（像是一塊麻將），骨頭中央刻著一個發出藍光的簡約符文。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

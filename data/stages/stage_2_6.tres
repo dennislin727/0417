@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/StageResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+stage_id = "stage_2_6"
+stage_name = "濕地主宰"
+chapter = 2
+waves = [{
+"monsters": [{"count": 2, "monster_id": "monster_slime_water"}, {"count": 1, "monster_id": "monster_slime_fire"}],
+"wave_index": 1
+}, {
+"monsters": [{"count": 2, "monster_id": "monster_slime_water"}, {"count": 2, "monster_id": "monster_slime_wood"}],
+"wave_index": 2
+}, {
+"monsters": [{"count": 2, "monster_id": "monster_slime_water"}, {"count": 2, "monster_id": "monster_slime_fire"}, {"count": 2, "monster_id": "monster_slime_wood"}],
+"wave_index": 3
+}]
+weather_mode = "random_weighted"
+fixed_weather = "rainy"
+weather_weights = {
+"foggy": 15,
+"night": 15,
+"rainy": 35,
+"sunny": 35
+}
+drop_table = [{
+"chance": 0.5,
+"item_id": "seed_ice_flower",
+"max": 2,
+"min": 1,
+"rarity": "common"
+}]
+stamina_cost = 3
+sweep_unlocked_by_three_star = true
+clear_star_on_clear = 3

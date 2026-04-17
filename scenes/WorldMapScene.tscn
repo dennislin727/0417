@@ -1,0 +1,135 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/WorldMapManager.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/ChapterStageListUI.gd" id="2"]
+
+[node name="WorldMapScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12549, 0.227451, 0.239216, 1)
+
+[node name="TopHint" type="Label" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 344.0
+offset_bottom = 44.0
+text = "世界地圖 - 點擊章節入口"
+horizontal_alignment = 1
+
+[node name="MapPoints" type="Node2D" parent="."]
+
+[node name="Chapter1Point" type="Marker2D" parent="MapPoints"]
+unique_name_in_owner = true
+position = Vector2(184, 200)
+
+[node name="Chapter2Point" type="Marker2D" parent="MapPoints"]
+unique_name_in_owner = true
+position = Vector2(116, 320)
+
+[node name="Chapter3Point" type="Marker2D" parent="MapPoints"]
+unique_name_in_owner = true
+position = Vector2(246, 430)
+
+[node name="Chapter1Button" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 128.0
+offset_top = 184.0
+offset_right = 240.0
+offset_bottom = 216.0
+text = "第一章：森林山地"
+
+[node name="Chapter2Button" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 60.0
+offset_top = 304.0
+offset_right = 172.0
+offset_bottom = 336.0
+text = "第二章：濕地遺跡"
+
+[node name="Chapter3Button" type="Button" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 190.0
+offset_top = 414.0
+offset_right = 302.0
+offset_bottom = 446.0
+text = "第三章：待解鎖"
+
+[node name="DebugButtons" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 600.0
+offset_right = 344.0
+offset_bottom = 632.0
+theme_override_constants/separation = 8
+
+[node name="DebugUnlockChapter2Button" type="Button" parent="DebugButtons"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Debug: 解鎖第二章"
+
+[node name="DebugResetProgressButton" type="Button" parent="DebugButtons"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Debug: 重置關卡進度"
+
+[node name="ChapterStageListUI" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -220.0
+offset_right = 160.0
+offset_bottom = 220.0
+script = ExtResource("2")
+
+[node name="PanelVBox" type="VBoxContainer" parent="ChapterStageListUI"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="ChapterStageListUI/PanelVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Chapter"
+horizontal_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="ChapterStageListUI/PanelVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="StageList" type="VBoxContainer" parent="ChapterStageListUI/PanelVBox/Scroll"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="CloseButton" type="Button" parent="ChapterStageListUI/PanelVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "關閉"
+
+[node name="RefillStaminaButton" type="Button" parent="ChapterStageListUI/PanelVBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "Debug: 補滿體力"

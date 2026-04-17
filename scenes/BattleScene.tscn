@@ -1,0 +1,739 @@
+[gd_scene load_steps=86 format=3 uid="uid://bb8s8bivd7o84"]
+
+[ext_resource type="Script" uid="uid://depnqr6a4i2ch" path="res://scripts/battle/BattleManager.gd" id="1"]
+[ext_resource type="Script" uid="uid://70kwfbv7hcus" path="res://scripts/battle/PetAnimController.gd" id="2"]
+[ext_resource type="Script" uid="uid://d1w2yqh7m48k2" path="res://scripts/battle/FeedbackManager.gd" id="3"]
+[ext_resource type="Resource" path="res://data/configs/battle_config.tres" id="4"]
+[ext_resource type="Resource" uid="uid://dyfdsxrqkglv" path="res://data/stages/stage_1_1.tres" id="5"]
+[ext_resource type="Resource" path="res://data/pets/squirrel/pet_squirrel_001.tres" id="6"]
+[ext_resource type="Resource" path="res://data/pets/bat/pet_bat_001.tres" id="7"]
+[ext_resource type="Resource" path="res://data/pets/beetle/pet_beetle_001.tres" id="8"]
+[ext_resource type="Resource" uid="uid://ig5jdx57kekx" path="res://data/monsters/monster_slime_fire.tres" id="9"]
+[ext_resource type="Resource" uid="uid://ce0jpxw8s2qdk" path="res://data/monsters/monster_slime_water.tres" id="10"]
+[ext_resource type="Resource" uid="uid://xocpb4m4gl2b" path="res://data/monsters/monster_slime_wood.tres" id="11"]
+[ext_resource type="Script" uid="uid://bjtywg5m5slus" path="res://resources/MonsterResource.gd" id="12_7acxt"]
+[ext_resource type="Script" uid="uid://dyofrvdna15lh" path="res://scripts/battle/HitFeedbackManager.gd" id="13_hitfb"]
+[ext_resource type="Script" uid="uid://bqilhnckd85j0" path="res://scripts/battle/BattleHealthOverlay.gd" id="14_health"]
+[ext_resource type="Script" uid="uid://7f4jr3ai5tmc" path="res://scripts/battle/BattleWeatherHud.gd" id="15_wx"]
+[ext_resource type="PackedScene" path="res://scenes/ui/StageFailedUI.tscn" id="16_fail"]
+[ext_resource type="Texture2D" uid="uid://d1ksryc6nsd5g" path="res://assets/battle_seal/seal_UI/soul/frame0000.png" id="17_ch463"]
+[ext_resource type="PackedScene" path="res://scenes/ui/StageResultUI.tscn" id="17_result"]
+[ext_resource type="Resource" uid="uid://7c0u7n17a8yq" path="res://data/monsters/monster_boss_gatekeeper.tres" id="18_boss"]
+[ext_resource type="Texture2D" uid="uid://0r08qt5cof0g" path="res://assets/battle_seal/seal_UI/soul/frame0001.png" id="18_h5qe7"]
+[ext_resource type="Script" uid="uid://c54c8swu1e0ah" path="res://scripts/battle/BattleDebugLayer.gd" id="19_debug"]
+[ext_resource type="Texture2D" uid="uid://b3vw8bxtbmxe1" path="res://assets/battle_seal/seal_UI/soul/frame0002.png" id="19_fnady"]
+[ext_resource type="Script" uid="uid://0tv6ds6y2143" path="res://scripts/battle/BattleGridManager.gd" id="20_grid"]
+[ext_resource type="Texture2D" uid="uid://bup3kcopyidn" path="res://assets/battle_seal/seal_UI/soul/frame0003.png" id="20_oqnmf"]
+[ext_resource type="Texture2D" uid="uid://cick24n7i6448" path="res://assets/battle_seal/seal_UI/soul/frame0004.png" id="21_642jd"]
+[ext_resource type="Script" uid="uid://cca6ldmuorhvk" path="res://scripts/battle/BattleTelegraphLayer.gd" id="21_tele"]
+[ext_resource type="Script" uid="uid://dgqt33wcxtrlh" path="res://scripts/battle/BattleDragController.gd" id="22_drag"]
+[ext_resource type="Texture2D" uid="uid://dpygc5tlwheqq" path="res://assets/battle_seal/seal_UI/soul/frame0005.png" id="22_ydwjb"]
+[ext_resource type="Resource" uid="uid://blm7oflvwtxxn" path="res://data/monsters/monster_temp_boss.tres" id="23_tempboss"]
+[ext_resource type="Texture2D" uid="uid://dfqw6qeh8sqd6" path="res://assets/battle_seal/seal_UI/soul/frame0006.png" id="23_y7qg8"]
+[ext_resource type="Texture2D" uid="uid://drngbwhdjow13" path="res://assets/battle_seal/seal_UI/soul/frame0007.png" id="24_3ypt2"]
+[ext_resource type="Script" uid="uid://cvk7f775r7u0n" path="res://scripts/battle/BattleGridOverlay2D.gd" id="24_gridov"]
+[ext_resource type="Texture2D" uid="uid://bglifomg5txrx" path="res://assets/battle_seal/seal_UI/soul/frame0008.png" id="25_at8rk"]
+[ext_resource type="SpriteFrames" path="res://data/temp_frames/temp_pet01_frames.tres" id="25_sf_p1"]
+[ext_resource type="Texture2D" uid="uid://bdiqdplkui1gy" path="res://assets/battle_seal/seal_UI/soul/frame0009.png" id="26_c62uo"]
+[ext_resource type="SpriteFrames" path="res://data/temp_frames/temp_pet02_frames.tres" id="26_sf_p2"]
+[ext_resource type="SpriteFrames" path="res://data/temp_frames/temp_pet03_frames.tres" id="27_sf_p3"]
+[ext_resource type="Texture2D" uid="uid://cgnnrvbxv20c7" path="res://assets/battle_seal/seal_UI/soul/frame0010.png" id="27_uw16o"]
+[ext_resource type="Texture2D" uid="uid://bbvg3gqqw3w67" path="res://assets/battle_seal/seal_UI/soul/frame0011.png" id="28_4eqnc"]
+[ext_resource type="SpriteFrames" path="res://data/temp_frames/temp_monster_frames.tres" id="28_sf_mon"]
+[ext_resource type="Texture2D" uid="uid://cf1tml2roeqv4" path="res://assets/battle_seal/seal_UI/soul/frame0012.png" id="29_l035x"]
+[ext_resource type="Texture2D" uid="uid://bwapqd24pxtwf" path="res://assets/fightscenes/fightscene_bg_board_and_grid.png" id="30_fight_bg"]
+[ext_resource type="Texture2D" uid="uid://d112sjlpvpts5" path="res://assets/battle_seal/seal_UI/soul/frame0013.png" id="30_glcsc"]
+[ext_resource type="Texture2D" uid="uid://cyqsuwtvo6f38" path="res://assets/battle_seal/seal_UI/soul/frame0014.png" id="31_82hfx"]
+[ext_resource type="Texture2D" uid="uid://bcf41dynit32b" path="res://assets/fightscenes/fightscene_button_exit_battle.png" id="31_exit_btn"]
+[ext_resource type="Script" uid="uid://bkt25butgqt78" path="res://scripts/battle/SkillReadyAura.gd" id="32_aura"]
+[ext_resource type="Script" uid="uid://bk1dp5npnpofs" path="res://scripts/battle/skill_fx/BattleSkillFxPlayer.gd" id="32_skill_fx"]
+[ext_resource type="Texture2D" uid="uid://b1cqa73hc4ewu" path="res://assets/battle_seal/seal_UI/soul/frame0015.png" id="32_xkysh"]
+[ext_resource type="Texture2D" uid="uid://bbd0xoojejdxn" path="res://assets/battle_seal/seal_UI/soul/frame0016.png" id="33_0whdi"]
+[ext_resource type="Texture2D" uid="uid://bqc01vp1gmaq0" path="res://assets/battle_seal/seal_UI/soul/frame0017.png" id="34_qmeo0"]
+[ext_resource type="Script" uid="uid://b3seg002pl3eu" path="res://scripts/battle/BattleSealManager.gd" id="34_seal_mgr"]
+[ext_resource type="Texture2D" uid="uid://d3unfnvf7kprh" path="res://assets/battle_seal/seal_UI/soul/frame0018.png" id="35_pbf2m"]
+[ext_resource type="Script" uid="uid://duefbf2huuyes" path="res://scripts/battle/BattleSealUI.gd" id="35_seal_ui"]
+[ext_resource type="Texture2D" uid="uid://dpqfo0ql4fp3d" path="res://assets/battle_seal/seal_UI/soul/frame0019.png" id="36_788cc"]
+[ext_resource type="Texture2D" uid="uid://t4vrtt4yitjb" path="res://assets/battle_seal/seal_UI/soul/frame0020.png" id="37_podn7"]
+[ext_resource type="Texture2D" uid="uid://bps4cxavelglh" path="res://assets/battle_seal/seal_UI/soul/frame0021.png" id="38_3sk3j"]
+[ext_resource type="Texture2D" uid="uid://d06n4e0xxyyrc" path="res://assets/battle_seal/seal_UI/soul/frame0022.png" id="39_joob5"]
+[ext_resource type="Texture2D" uid="uid://d3jqlkchql47q" path="res://assets/battle_seal/seal_UI/soul/frame0023.png" id="40_j4rk1"]
+[ext_resource type="Texture2D" uid="uid://b6trl18qwnihp" path="res://assets/battle_seal/seal_UI/soul/frame0024.png" id="41_sxu03"]
+[ext_resource type="Texture2D" uid="uid://dq2o2x4t2d8ta" path="res://assets/battle_seal/seal_UI/soul/frame40000.png" id="42_q5515"]
+[ext_resource type="Texture2D" uid="uid://h4ouwkp6mjgr" path="res://assets/battle_seal/seal_UI/idle/frame10000.png" id="43_smfbe"]
+[ext_resource type="Texture2D" uid="uid://cgkuyphsalelk" path="res://assets/battle_seal/seal_UI/idle/frame10001.png" id="44_rg3by"]
+[ext_resource type="Texture2D" uid="uid://chw144qu3qayx" path="res://assets/battle_seal/seal_UI/idle/frame10002.png" id="45_abkrx"]
+[ext_resource type="Texture2D" uid="uid://d06aqedi30iq3" path="res://assets/battle_seal/seal_UI/soul/frame40001.png" id="46_qitxr"]
+[ext_resource type="Texture2D" uid="uid://b4xaj6nyhafqy" path="res://assets/battle_seal/seal_UI/soul/frame40002.png" id="47_mf6oc"]
+[ext_resource type="Texture2D" uid="uid://sgdq360kitcr" path="res://assets/battle_seal/seal_UI/soul/frame40003.png" id="48_6w2ay"]
+[ext_resource type="Texture2D" uid="uid://hp2by430ui3" path="res://assets/battle_seal/seal_UI/soul/frame40004.png" id="49_nowj5"]
+[ext_resource type="Texture2D" uid="uid://b2x6b1280vw0m" path="res://assets/battle_seal/seal_UI/soul/frame40005.png" id="50_aqvho"]
+[ext_resource type="Texture2D" uid="uid://d0cexew2cfv7b" path="res://assets/battle_seal/seal_UI/soul/frame40006.png" id="51_e3fkm"]
+[ext_resource type="Texture2D" uid="uid://ca2fee6ra0e1u" path="res://assets/battle_seal/seal_UI/soul/frame40007.png" id="52_6gg4x"]
+[ext_resource type="Texture2D" uid="uid://bgmp2cmf5h7un" path="res://assets/battle_seal/seal_UI/soul/frame40008.png" id="53_ilej8"]
+[ext_resource type="Texture2D" uid="uid://d1r0sul48xbk2" path="res://assets/battle_seal/seal_UI/soul/frame40009.png" id="54_1vdlv"]
+[ext_resource type="Texture2D" uid="uid://bep8ti7c1bwnl" path="res://assets/battle_seal/seal_UI/soul/frame40010.png" id="55_82pro"]
+[ext_resource type="Texture2D" uid="uid://iuy4esj2q4t2" path="res://assets/battle_seal/seal_UI/soul/frame40011.png" id="56_an21v"]
+[ext_resource type="Texture2D" uid="uid://biibv4isqsnmx" path="res://assets/battle_seal/seal_UI/soul/frame40012.png" id="57_8ghve"]
+[ext_resource type="Texture2D" uid="uid://cxca2vtifk4c5" path="res://assets/battle_seal/seal_UI/soul/frame40013.png" id="58_714j0"]
+[ext_resource type="Texture2D" uid="uid://bou1ly4cex41x" path="res://assets/battle_seal/seal_UI/soul/frame40014.png" id="59_b7yaj"]
+[ext_resource type="Texture2D" uid="uid://djbm42rv1haoe" path="res://assets/battle_seal/seal_UI/soul/frame40015.png" id="60_8uddr"]
+[ext_resource type="PackedScene" uid="uid://n11v3gd8ci0c" path="res://scenes/battle/BattleSkillSlot.tscn" id="61_skill_slot"]
+[ext_resource type="FontFile" uid="uid://de4gw6p2lunjg" path="res://assets/ui/PixelFont.ttf" id="62_h5qe7"]
+[ext_resource type="Texture2D" uid="uid://b35cehc0j2ec6" path="res://assets/fightscenes/fightscene_pet_hp_bar_track.png" id="70_y7qg8"]
+[ext_resource type="Texture2D" uid="uid://dpxi75j2euotg" path="res://assets/fightscenes/fightscene_pet_hp_bar_fill_red.png" id="71_3ypt2"]
+[ext_resource type="Texture2D" uid="uid://bbyx7emvpcte8" path="res://assets/fightscenes/fightscene_enemy_hp_bar_track.png" id="72_at8rk"]
+[ext_resource type="Texture2D" uid="uid://dgxf3ge5qxw6t" path="res://assets/fightscenes/fightscene_enemy_hp_bar_fill_red.png" id="73_c62uo"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ej4si"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_ch463")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_h5qe7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_fnady")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_oqnmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_642jd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ydwjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_y7qg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_3ypt2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_at8rk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_c62uo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_uw16o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_4eqnc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_l035x")
+}],
+"loop": false,
+"name": &"open",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_glcsc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_82hfx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_xkysh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_0whdi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_qmeo0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_pbf2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_788cc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_podn7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_3sk3j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_joob5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_j4rk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_sxu03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_q5515")
+}],
+"loop": false,
+"name": &"spell",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43_smfbe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_rg3by")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_abkrx")
+}],
+"loop": true,
+"name": &"spell_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("46_qitxr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_mf6oc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_6w2ay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_nowj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_aqvho")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_e3fkm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_6gg4x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_ilej8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_1vdlv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_82pro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_an21v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_8ghve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_714j0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_b7yaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_8uddr")
+}],
+"loop": false,
+"name": &"sword_fall",
+"speed": 12.0
+}]
+
+[node name="BattleScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BattleBackground" type="TextureRect" parent="."]
+z_index = -8
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("30_fight_bg")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BattlefieldRoot" type="Node2D" parent="."]
+
+[node name="GridOverlay" type="Node2D" parent="BattlefieldRoot"]
+visible = false
+z_index = -2
+script = ExtResource("24_gridov")
+
+[node name="EnemyZone" type="Control" parent="BattlefieldRoot"]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 50.0
+offset_right = 360.0
+offset_bottom = 200.0
+
+[node name="MidZone" type="Control" parent="BattlefieldRoot"]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 200.0
+offset_right = 360.0
+offset_bottom = 515.0
+metadata/_edit_lock_ = true
+
+[node name="AllyZone" type="Control" parent="BattlefieldRoot"]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 515.0
+offset_right = 360.0
+offset_bottom = 530.0
+
+[node name="EnemyFront" type="Node2D" parent="BattlefieldRoot"]
+y_sort_enabled = true
+
+[node name="Enemy1" type="Node2D" parent="BattlefieldRoot/EnemyFront"]
+position = Vector2(180, 192)
+script = ExtResource("2")
+team = "enemy"
+monster_data = ExtResource("23_tempboss")
+battle_config = ExtResource("4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="BattlefieldRoot/EnemyFront/Enemy1"]
+position = Vector2(-2, 90)
+sprite_frames = ExtResource("28_sf_mon")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(2, -90)
+
+[node name="SkillReadyAura" type="Node2D" parent="BattlefieldRoot/EnemyFront/Enemy1"]
+z_index = -1
+position = Vector2(0, 8)
+script = ExtResource("32_aura")
+
+[node name="BattleTelegraphLayer" type="Node2D" parent="BattlefieldRoot"]
+z_index = 40
+script = ExtResource("21_tele")
+
+[node name="AllyFront" type="Node2D" parent="BattlefieldRoot"]
+y_sort_enabled = true
+
+[node name="Ally1" type="Node2D" parent="BattlefieldRoot/AllyFront"]
+position = Vector2(94, 479)
+script = ExtResource("2")
+pet_data = ExtResource("6")
+battle_config = ExtResource("4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="BattlefieldRoot/AllyFront/Ally1"]
+position = Vector2(2, 38)
+sprite_frames = ExtResource("25_sf_p1")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(-1, -36)
+
+[node name="SkillReadyAura" type="Node2D" parent="BattlefieldRoot/AllyFront/Ally1"]
+z_index = -1
+position = Vector2(0, 8)
+script = ExtResource("32_aura")
+
+[node name="Ally2" type="Node2D" parent="BattlefieldRoot/AllyFront"]
+position = Vector2(180, 481)
+script = ExtResource("2")
+pet_data = ExtResource("7")
+battle_config = ExtResource("4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="BattlefieldRoot/AllyFront/Ally2"]
+position = Vector2(-2, 34)
+sprite_frames = ExtResource("26_sf_p2")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -36)
+
+[node name="SkillReadyAura" type="Node2D" parent="BattlefieldRoot/AllyFront/Ally2"]
+z_index = -1
+position = Vector2(0, 8)
+script = ExtResource("32_aura")
+
+[node name="Ally3" type="Node2D" parent="BattlefieldRoot/AllyFront"]
+position = Vector2(262, 483)
+script = ExtResource("2")
+pet_data = ExtResource("8")
+battle_config = ExtResource("4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="BattlefieldRoot/AllyFront/Ally3"]
+position = Vector2(0, 31)
+sprite_frames = ExtResource("27_sf_p3")
+animation = &"idle"
+autoplay = "idle"
+offset = Vector2(0, -28)
+
+[node name="SkillReadyAura" type="Node2D" parent="BattlefieldRoot/AllyFront/Ally3"]
+z_index = -1
+position = Vector2(0, 8)
+script = ExtResource("32_aura")
+
+[node name="SkillTargetMarker" type="Marker2D" parent="BattlefieldRoot"]
+position = Vector2(180, 290)
+
+[node name="TopBar" type="Control" parent="."]
+z_index = 8
+layout_mode = 1
+anchors_preset = 0
+offset_right = 360.0
+offset_bottom = 50.0
+
+[node name="WeatherLabel" type="Label" parent="TopBar"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 240.0
+offset_bottom = 40.0
+text = "weather"
+
+[node name="ExitBattleButton" type="TextureButton" parent="TopBar"]
+layout_mode = 0
+offset_left = 286.0
+offset_top = 7.0
+offset_right = 384.0
+offset_bottom = 45.0
+texture_normal = ExtResource("31_exit_btn")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BackpackTarget" type="Marker2D" parent="TopBar"]
+position = Vector2(336, 25)
+
+[node name="OpeningPromptLabel" type="Label" parent="TopBar"]
+visible = false
+layout_mode = 0
+offset_left = 12.0
+offset_top = 30.0
+offset_right = 348.0
+offset_bottom = 50.0
+
+[node name="SkillSlotLeft" parent="." instance=ExtResource("61_skill_slot")]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 568.0
+offset_right = 138.0
+offset_bottom = 676.0
+
+[node name="SkillSlotMid" parent="." instance=ExtResource("61_skill_slot")]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 568.0
+offset_right = 232.0
+offset_bottom = 676.0
+ui_slot_index = 1
+
+[node name="SkillSlotRight" parent="." instance=ExtResource("61_skill_slot")]
+layout_mode = 0
+offset_left = 221.0
+offset_top = 568.0
+offset_right = 325.0
+offset_bottom = 676.0
+ui_slot_index = 2
+
+[node name="BattleSealLayer" type="CanvasLayer" parent="."]
+layer = 45
+
+[node name="SealToggleButton" type="Button" parent="BattleSealLayer"]
+offset_left = 260.0
+offset_top = 500.0
+offset_right = 348.0
+offset_bottom = 538.0
+disabled = true
+toggle_mode = true
+text = "封印"
+
+[node name="BattleSealRoot" type="Node2D" parent="BattleSealLayer"]
+script = ExtResource("34_seal_mgr")
+
+[node name="BattleSealUI" type="Control" parent="BattleSealLayer/BattleSealRoot"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 360.0
+offset_bottom = 640.0
+mouse_filter = 2
+script = ExtResource("35_seal_ui")
+metadata/_edit_lock_ = true
+
+[node name="Filter" type="ColorRect" parent="BattleSealLayer/BattleSealRoot/BattleSealUI"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.42)
+
+[node name="ActorPlayer" type="AnimatedSprite2D" parent="BattleSealLayer/BattleSealRoot/BattleSealUI"]
+position = Vector2(181, 325)
+scale = Vector2(2.91473, 2.91473)
+sprite_frames = SubResource("SpriteFrames_ej4si")
+animation = &"open"
+metadata/_edit_lock_ = true
+
+[node name="HintLabel" type="Label" parent="BattleSealLayer/BattleSealRoot/BattleSealUI"]
+z_index = 50
+z_as_relative = false
+layout_mode = 0
+offset_left = 20.0
+offset_top = 430.0
+offset_right = 340.0
+offset_bottom = 470.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FeedbackManager" type="Node" parent="."]
+script = ExtResource("3")
+battle_config = ExtResource("4")
+loot_target_path = NodePath("../TopBar/BackpackTarget")
+
+[node name="CutInOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 360.0
+offset_bottom = 640.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.42)
+
+[node name="WaveOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+offset_right = 360.0
+offset_bottom = 640.0
+mouse_filter = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="WaveLabel" type="Label" parent="WaveOverlay"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -16.0
+offset_right = 70.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "WAVE 1"
+horizontal_alignment = 1
+
+[node name="PauseMenuOverlay" type="ColorRect" parent="."]
+visible = false
+z_index = 60
+layout_mode = 1
+offset_right = 360.0
+offset_bottom = 640.0
+color = Color(0, 0, 0, 0.55)
+
+[node name="PauseMenuPanel" type="Panel" parent="PauseMenuOverlay"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -118.0
+offset_top = -72.0
+offset_right = 118.0
+offset_bottom = 72.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PauseTitle" type="Label" parent="PauseMenuOverlay/PauseMenuPanel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 12.0
+offset_right = 216.0
+offset_bottom = 40.0
+text = "戰鬥暫停"
+horizontal_alignment = 1
+
+[node name="ContinueBattleButton" type="Button" parent="PauseMenuOverlay/PauseMenuPanel"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 46.0
+offset_right = 204.0
+offset_bottom = 78.0
+text = "繼續戰鬥"
+
+[node name="BackToMapButton" type="Button" parent="PauseMenuOverlay/PauseMenuPanel"]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 90.0
+offset_right = 204.0
+offset_bottom = 122.0
+text = "回到地圖"
+
+[node name="DamageFloatLayer" type="CanvasLayer" parent="."]
+layer = 80
+
+[node name="DamagePreview200" type="Label" parent="DamageFloatLayer"]
+anchors_preset = -1
+anchor_right = 0.0472222
+anchor_bottom = 0.0234375
+offset_left = 170.0
+offset_top = 210.0
+offset_right = 230.0
+offset_bottom = 234.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("62_h5qe7")
+theme_override_font_sizes/font_size = 28
+text = "200"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="BattleSkillFxPlayer" type="Node" parent="."]
+script = ExtResource("32_skill_fx")
+
+[node name="BattleGridManager" type="Node" parent="."]
+script = ExtResource("20_grid")
+grid_origin_x = 94.605
+grid_origin_y = 337.72
+cell_w = 82.47
+cell_h = 73.315
+
+[node name="HitFeedbackManager" type="Node" parent="."]
+script = ExtResource("13_hitfb")
+shake_target_path = NodePath("../BattlefieldRoot")
+damage_float_layer_path = NodePath("../DamageFloatLayer")
+
+[node name="BattleWeatherHud" type="CanvasLayer" parent="."]
+script = ExtResource("15_wx")
+battle_manager_path = NodePath("../BattleManager")
+
+[node name="BattleHealthOverlay" type="CanvasLayer" parent="."]
+layer = 30
+script = ExtResource("14_health")
+battle_manager_path = NodePath("../BattleManager")
+enemy_hp_slot_screen_offsets = PackedVector2Array(0, 0, 108, 18, -108, 18)
+use_scene_authored_positions = false
+
+[node name="BarsRoot" type="Control" parent="BattleHealthOverlay"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="AllyBar1" type="TextureProgressBar" parent="BattleHealthOverlay/BarsRoot"]
+custom_minimum_size = Vector2(61, 16)
+layout_mode = 0
+offset_left = 44.0
+offset_top = 445.0
+offset_right = 116.0
+offset_bottom = 459.0
+mouse_filter = 2
+step = 0.01
+value = 72.0
+texture_under = ExtResource("70_y7qg8")
+texture_progress = ExtResource("71_3ypt2")
+
+[node name="AllyBar2" type="TextureProgressBar" parent="BattleHealthOverlay/BarsRoot"]
+custom_minimum_size = Vector2(61, 16)
+layout_mode = 0
+offset_left = 144.0
+offset_top = 445.0
+offset_right = 216.0
+offset_bottom = 459.0
+mouse_filter = 2
+step = 0.01
+value = 56.0
+texture_under = ExtResource("70_y7qg8")
+texture_progress = ExtResource("71_3ypt2")
+
+[node name="AllyBar3" type="TextureProgressBar" parent="BattleHealthOverlay/BarsRoot"]
+custom_minimum_size = Vector2(61, 16)
+layout_mode = 0
+offset_left = 244.0
+offset_top = 445.0
+offset_right = 316.0
+offset_bottom = 459.0
+mouse_filter = 2
+step = 0.01
+value = 40.0
+texture_under = ExtResource("70_y7qg8")
+texture_progress = ExtResource("71_3ypt2")
+
+[node name="EnemyHpBarsDock" type="Control" parent="BattleHealthOverlay"]
+z_index = 400
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="EnemyBar1" type="TextureProgressBar" parent="BattleHealthOverlay/EnemyHpBarsDock"]
+custom_minimum_size = Vector2(265, 71)
+layout_mode = 0
+offset_left = 128.0
+offset_top = 121.0
+offset_right = 232.0
+offset_bottom = 135.0
+mouse_filter = 2
+step = 0.01
+value = 76.0
+texture_under = ExtResource("72_at8rk")
+texture_progress = ExtResource("73_c62uo")
+
+[node name="BattleDebugLayer" type="CanvasLayer" parent="."]
+layer = 40
+script = ExtResource("19_debug")
+battle_manager_path = NodePath("../BattleManager")
+enemy_zone_path = NodePath("../BattlefieldRoot/EnemyZone")
+mid_zone_path = NodePath("../BattlefieldRoot/MidZone")
+ally_zone_path = NodePath("../BattlefieldRoot/AllyZone")
+skill_target_marker_path = NodePath("../BattlefieldRoot/SkillTargetMarker")
+grid_manager_path = NodePath("../BattleGridManager")
+debug_enabled = false
+
+[node name="BattleDragController" type="Node" parent="."]
+script = ExtResource("22_drag")
+battle_manager_path = NodePath("../BattleManager")
+grid_manager_path = NodePath("../BattleGridManager")
+
+[node name="StageFailedUI" parent="." instance=ExtResource("16_fail")]
+visible = false
+
+[node name="StageResultUI" parent="." instance=ExtResource("17_result")]
+visible = false
+
+[node name="BattleManager" type="Node" parent="."]
+script = ExtResource("1")
+stage_data = ExtResource("5")
+battle_config = ExtResource("4")
+monster_library = Array[ExtResource("12_7acxt")]([ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("18_boss"), ExtResource("23_tempboss")])
+ally_actor_paths = Array[NodePath]([NodePath("../BattlefieldRoot/AllyFront/Ally1"), NodePath("../BattlefieldRoot/AllyFront/Ally2"), NodePath("../BattlefieldRoot/AllyFront/Ally3")])
+enemy_actor_paths = Array[NodePath]([NodePath("../BattlefieldRoot/EnemyFront/Enemy1")])
+feedback_manager_path = NodePath("../FeedbackManager")
+cut_in_panel_path = NodePath("../CutInOverlay")
+weather_label_path = NodePath("../TopBar/WeatherLabel")
+wave_overlay_path = NodePath("../WaveOverlay")
+wave_label_path = NodePath("../WaveOverlay/WaveLabel")
+battlefield_root_path = NodePath("../BattlefieldRoot")
+opening_prompt_label_path = NodePath("../TopBar/OpeningPromptLabel")
+stage_background_path = NodePath("../BattleBackground")
+exit_button_path = NodePath("../TopBar/ExitBattleButton")
+hit_feedback_path = NodePath("../HitFeedbackManager")
+grid_manager_path = NodePath("../BattleGridManager")
+telegraph_layer_path = NodePath("../BattlefieldRoot/BattleTelegraphLayer")
+drag_controller_path = NodePath("../BattleDragController")

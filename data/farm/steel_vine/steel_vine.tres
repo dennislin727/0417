@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "steel_vine"
+display_name = "鋼鐵藤蔓"
+item_type = "material"
+short_desc = "帶鋼鐵質地的藤蔓材料，適合鍛造系配方。"
+tags = PackedStringArray("crop")

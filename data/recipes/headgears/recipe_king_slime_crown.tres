@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_king_slime_crown"
+display_name = "鐵匠：史萊姆國王冠"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "slime"
+}, {
+"amount": 1,
+"item_id": "metal_flower"
+}, {
+"amount": 1,
+"item_id": "pulsing_core"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "king_slime_crown"
+}]
+unlock_item_ids = PackedStringArray()

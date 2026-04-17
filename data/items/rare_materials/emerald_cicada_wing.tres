@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "emerald_cicada_wing"
+display_name = "翡翠蟬翼"
+rarity = "rare"
+item_type = "material"
+stack_limit = 999
+short_desc = "兩片半透明的橢圓形翅膀，併攏在一起像是一片葉子。顏色是清透的蘋果綠，翅膀上的紋路被簡化成幾個幾何線條。"
+tags = PackedStringArray("rare_drop", "monster_drop", "craft_material")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "slime_leaf_sunhat"
+display_name = "史萊姆葉片遮陽帽"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "寬大的花瓣遮擋陽光，史萊姆 Q 彈地趴在帽簷上，鏡面反射出刺眼的高光。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

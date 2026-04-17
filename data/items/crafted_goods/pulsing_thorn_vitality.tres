@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "pulsing_thorn_vitality"
+display_name = "荊棘紅藥"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：荊棘之心 + 脈動核心。裝在瓶中仍會像心臟般微弱跳動，能瞬間充盈飲用者的血脈，大幅提升生命上限。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

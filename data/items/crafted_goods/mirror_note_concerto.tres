@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "mirror_note_concerto"
+display_name = "鏡律共振水"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：鏡像葉 + 音符花。閃閃發光的亮黃色液體。鏡像葉的反射速度與音符花的節奏感結合，讓你的反應速度與動作頻率精準且快速。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

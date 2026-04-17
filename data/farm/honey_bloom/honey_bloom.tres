@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "honey_bloom"
+display_name = "蜂蜜花"
+item_type = "material"
+short_desc = "香甜花材，可用於花店與甜點店加工。"
+tags = PackedStringArray("crop")

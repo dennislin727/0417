@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "ancient_sunlight_essence"
+display_name = "萬靈精華"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：太陽花瓣 + 陽光化石。靈藥中的極品，散發不可忽視的金光，入口即化，讓全員狀態瞬間達到極致巔峰。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

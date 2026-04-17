@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "glass_bone_marrow"
+display_name = "琉璃骨髓萃取"
+rarity = "special"
+item_type = "material"
+short_desc = "配方：龍骨枝 + 玻璃草。清澈見底的透明藥水，隱約能看到像骨頭般的白色沉澱。這種純淨的力量能鞏固精神，使心智不被外界的負面效果影響。"
+tags = PackedStringArray("crafted", "elixir", "dessert")

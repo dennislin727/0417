@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/ItemResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+item_id = "aurora_crystal_tiara"
+display_name = "極光冰晶后冠"
+rarity = "rare"
+usable_in_battle = false
+item_type = "material"
+stack_limit = 99
+short_desc = "冰晶花瓣圍繞成冠狀，中心懸浮著極光露水，反射出七彩冷光。"
+tags = PackedStringArray("equip", "headgear", "cosmetic")

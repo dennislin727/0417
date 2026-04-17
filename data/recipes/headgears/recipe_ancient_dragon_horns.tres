@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_ancient_dragon_horns"
+display_name = "鐵匠：古龍之角"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "dragon_bone_branch"
+}, {
+"amount": 1,
+"item_id": "runed_bone_shard"
+}, {
+"amount": 1,
+"item_id": "iridescent_scale"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "ancient_dragon_horns"
+}]
+unlock_item_ids = PackedStringArray()

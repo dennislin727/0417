@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CraftRecipeResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/CraftRecipeResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+recipe_id = "recipe_iridescent_dragon_mask"
+display_name = "鐵匠：虹彩龍骨假面"
+shop_type = "blacksmith"
+input_items = [{
+"amount": 1,
+"item_id": "iridescent_scale"
+}, {
+"amount": 1,
+"item_id": "runed_bone_shard"
+}]
+output_items = [{
+"amount": 1,
+"item_id": "iridescent_dragon_mask"
+}]
+unlock_item_ids = PackedStringArray()
